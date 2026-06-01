@@ -1,0 +1,100 @@
+{
+  "languages": [
+    {
+      "code": "ro",
+      "name": "Romanian",
+      "nativeName": "Română",
+      "script": "Latn",
+      "direction": "ltr",
+      "locale": "ro-RO"
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "nativeName": "English",
+      "script": "Latn",
+      "direction": "ltr",
+      "locale": "en-GB"
+    },
+    {
+      "code": "tr",
+      "name": "Turkish",
+      "nativeName": "Türkçe",
+      "script": "Latn",
+      "direction": "ltr",
+      "locale": "tr-TR"
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "nativeName": "Français",
+      "script": "Latn",
+      "direction": "ltr",
+      "locale": "fr-FR"
+    },
+    {
+      "code": "it",
+      "name": "Italian",
+      "nativeName": "Italiano",
+      "script": "Latn",
+      "direction": "ltr",
+      "locale": "it-IT"
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "nativeName": "Español",
+      "script": "Latn",
+      "direction": "ltr",
+      "locale": "es-ES"
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "nativeName": "Deutsch",
+      "script": "Latn",
+      "direction": "ltr",
+      "locale": "de-DE"
+    },
+    {
+      "code": "pl",
+      "name": "Polish",
+      "nativeName": "Polski",
+      "script": "Latn",
+      "direction": "ltr",
+      "locale": "pl-PL"
+    },
+    {
+      "code": "ar",
+      "name": "Arabic",
+      "nativeName": "العربية",
+      "script": "Arab",
+      "direction": "rtl",
+      "locale": "ar-SA"
+    },
+    {
+      "code": "nl",
+      "name": "Dutch",
+      "nativeName": "Nederlands",
+      "script": "Latn",
+      "direction": "ltr",
+      "locale": "nl-NL"
+    },
+    {
+      "code": "fi",
+      "name": "Finnish",
+      "nativeName": "Suomi",
+      "script": "Latn",
+      "direction": "ltr",
+      "locale": "fi-FI"
+    },
+    {
+      "code": "sv",
+      "name": "Swedish",
+      "nativeName": "Svenska",
+      "script": "Latn",
+      "direction": "ltr",
+      "locale": "sv-SE"
+    }
+  ]
+}

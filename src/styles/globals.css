@@ -1,0 +1,178 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica,
+    Arial, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  --vg-subject: #1d4ed8;
+  --vg-subject-bg: #dbeafe;
+  --vg-verb: #15803d;
+  --vg-verb-bg: #dcfce7;
+  --vg-object: #b45309;
+  --vg-object-bg: #fef3c7;
+  --vg-indirect: #0f766e;
+  --vg-indirect-bg: #ccfbf1;
+  --vg-modifier: #7e22ce;
+  --vg-modifier-bg: #f3e8ff;
+  --vg-negation: #b91c1c;
+  --vg-negation-bg: #fee2e2;
+  --vg-grammar: #a16207;
+  --vg-grammar-bg: #fef9c3;
+  --vg-connector: #4b5563;
+  --vg-connector-bg: #f3f4f6;
+}
+
+.dark {
+  color-scheme: dark;
+  --vg-subject: #93c5fd;
+  --vg-subject-bg: #1e3a8a4d;
+  --vg-verb: #86efac;
+  --vg-verb-bg: #14532d66;
+  --vg-object: #fbbf24;
+  --vg-object-bg: #78350f66;
+  --vg-indirect: #5eead4;
+  --vg-indirect-bg: #134e4a66;
+  --vg-modifier: #d8b4fe;
+  --vg-modifier-bg: #581c8766;
+  --vg-negation: #fca5a5;
+  --vg-negation-bg: #7f1d1d66;
+  --vg-grammar: #fde047;
+  --vg-grammar-bg: #713f1266;
+  --vg-connector: #d1d5db;
+  --vg-connector-bg: #37415199;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: #f8fafc;
+  color: #0f172a;
+  -webkit-font-smoothing: antialiased;
+}
+
+.dark body {
+  background-color: #0b1120;
+  color: #e2e8f0;
+}
+
+/* Blog article typography */
+.blog-prose h2 {
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  font-family: var(--font-serif, Georgia, serif);
+  font-size: 1.6rem;
+  color: #0f172a;
+}
+.dark .blog-prose h2 {
+  color: #f5f5f4;
+}
+.blog-prose p,
+.blog-prose li {
+  margin-bottom: 0.85rem;
+}
+.blog-prose ul {
+  margin: 1rem 0;
+  padding-inline-start: 1.25rem;
+  list-style: disc;
+}
+.blog-prose code {
+  border-radius: 0.25rem;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 0.1rem 0.35rem;
+  font-size: 0.9em;
+}
+.md-callout {
+  margin: 1.5rem 0;
+  border-start-start-radius: 0.75rem;
+  border-start-end-radius: 0.75rem;
+  border-inline-start: 3px solid #f59e0b;
+  background: rgba(245, 158, 11, 0.08);
+  padding: 1rem 1.25rem;
+  color: #b45309;
+}
+.dark .md-callout {
+  color: #fcd34d;
+}
+
+/* Semantic token styling. Colors live here, never in card content. */
+.vg {
+  --vg-color: inherit;
+  --vg-bg: transparent;
+  --vg-line: transparent;
+}
+
+.vg-subject {
+  --vg-color: var(--vg-subject);
+  --vg-bg: var(--vg-subject-bg);
+  --vg-line: var(--vg-subject);
+}
+.vg-verb {
+  --vg-color: var(--vg-verb);
+  --vg-bg: var(--vg-verb-bg);
+  --vg-line: var(--vg-verb);
+}
+.vg-object {
+  --vg-color: var(--vg-object);
+  --vg-bg: var(--vg-object-bg);
+  --vg-line: var(--vg-object);
+}
+.vg-indirect-object {
+  --vg-color: var(--vg-indirect);
+  --vg-bg: var(--vg-indirect-bg);
+  --vg-line: var(--vg-indirect);
+}
+.vg-modifier {
+  --vg-color: var(--vg-modifier);
+  --vg-bg: var(--vg-modifier-bg);
+  --vg-line: var(--vg-modifier);
+}
+.vg-negation {
+  --vg-color: var(--vg-negation);
+  --vg-bg: var(--vg-negation-bg);
+  --vg-line: var(--vg-negation);
+}
+.vg-grammar {
+  --vg-color: var(--vg-grammar);
+  --vg-bg: var(--vg-grammar-bg);
+  --vg-line: var(--vg-grammar);
+}
+.vg-connector {
+  --vg-color: var(--vg-connector);
+  --vg-bg: var(--vg-connector-bg);
+  --vg-line: var(--vg-connector);
+}
+
+.token-colored {
+  color: var(--vg-color);
+  background-color: var(--vg-bg);
+  box-shadow: inset 0 -2px 0 0 var(--vg-line);
+}
+
+.legend-swatch {
+  background-color: var(--vg-bg, transparent);
+  color: var(--vg-color, inherit);
+  box-shadow: inset 0 -2px 0 0 var(--vg-line, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "profile_001",
+  "motherLanguage": "en",
+  "targetLanguage": "ro",
+  "explanationLanguage": "en",
+  "dailyNewCards": 10,
+  "dailyReviewLimit": 100,
+  "learningMode": "sentence-first",
+  "showLiteralTranslation": true,
+  "showGrammarAnalysis": true,
+  "showSentenceDiagram": true,
+  "showPronunciation": true,
+  "reviewSettings": {
+    "desiredRetention": 0.9,
+    "maximumIntervalDays": 365,
+    "learningSteps": ["1m", "10m"],
+    "relearningSteps": ["10m"]
+  }
+}
