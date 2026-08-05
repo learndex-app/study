@@ -1,0 +1,445 @@
+{
+  "decks": [
+    {
+      "id": "es-advanced-discussion-001",
+      "title": {
+        "en": "Advanced Discussion",
+        "ro": "Discuție avansată",
+        "tr": "İleri Tartışma",
+        "fr": "Discussion avancée",
+        "it": "Discussione avanzata",
+        "es": "Discusión avanzada",
+        "de": "Fortgeschrittene Diskussion",
+        "pl": "Zaawansowana dyskusja",
+        "ar": "مناقشة متقدمة",
+        "nl": "Geavanceerde discussie",
+        "fi": "Edistynyt keskustelu",
+        "sv": "Avancerad diskussion"
+      },
+      "description": {
+        "en": "Practical advanced discussion sentences in Español.",
+        "ro": "Propoziții practice {scenariu} în {limbă}.",
+        "tr": "Türkçe dilinde pratik {senaryo} cümleleri.",
+        "fr": "Phrases pratiques de {scénario} en {langue}.",
+        "it": "Frasi pratiche sullo discussione avanzata in {lingua}.",
+        "es": "Oraciones prácticas de {escenario} en {idioma}.",
+        "de": "Praktische {Scenario}-Sätze in {Sprache}.",
+        "pl": "Praktyczne zdania w {scenariuszu} w języku {język}.",
+        "ar": "جمل {سيناريو} عملية باللغة {اللغة}.",
+        "nl": "Praktische geavanceerde discussie zinnen in {taal}.",
+        "fi": "Käytännön edistynyt keskustelu lauseita Suomi.",
+        "sv": "Praktiska avancerad diskussion meningar på {språk}."
+      },
+      "targetLanguage": "es",
+      "supportedExplanationLanguages": [
+        "ro",
+        "en",
+        "tr",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "pl",
+        "ar",
+        "nl",
+        "fi",
+        "sv"
+      ],
+      "level": "B2",
+      "category": "advanced-discussion",
+      "tags": [
+        "advanced-discussion",
+        "b2",
+        "scenario-based"
+      ],
+      "cardIds": [
+        "es_b2_01_0001",
+        "es_b2_01_0002",
+        "es_b2_01_0003",
+        "es_b2_01_0004",
+        "es_b2_01_0005",
+        "es_b2_01_0006"
+      ],
+      "totalCards": 6,
+      "version": 1
+    },
+    {
+      "id": "es-literature-media-001",
+      "title": {
+        "en": "Literature & Media",
+        "ro": "Literatură și mass-media",
+        "tr": "Edebiyat ve Medya",
+        "fr": "Littérature et médias",
+        "it": "Letteratura e media",
+        "es": "Literatura y medios",
+        "de": "Literatur & Medien",
+        "pl": "Literatura i media",
+        "ar": "الأدب والإعلام",
+        "nl": "Literatuur & Media",
+        "fi": "Kirjallisuus & Media",
+        "sv": "Litteratur & Media"
+      },
+      "description": {
+        "en": "Practical literature & media sentences in Español.",
+        "ro": "Propoziții practice {scenariu} în {limbă}.",
+        "tr": "Türkçe dilinde pratik {senaryo} cümleleri.",
+        "fr": "Phrases pratiques de {scénario} en {langue}.",
+        "it": "Frasi pratiche sullo letteratura e media in {lingua}.",
+        "es": "Oraciones prácticas de {escenario} en {idioma}.",
+        "de": "Praktische {Scenario}-Sätze in {Sprache}.",
+        "pl": "Praktyczne zdania w {scenariuszu} w języku {język}.",
+        "ar": "جمل {سيناريو} عملية باللغة {اللغة}.",
+        "nl": "Praktische literatuur & media zinnen in {taal}.",
+        "fi": "Käytännön kirjallisuus & media lauseita Suomi.",
+        "sv": "Praktiska litteratur & media meningar på {språk}."
+      },
+      "targetLanguage": "es",
+      "supportedExplanationLanguages": [
+        "ro",
+        "en",
+        "tr",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "pl",
+        "ar",
+        "nl",
+        "fi",
+        "sv"
+      ],
+      "level": "B2",
+      "category": "literature-media",
+      "tags": [
+        "literature-media",
+        "b2",
+        "scenario-based"
+      ],
+      "cardIds": [
+        "es_b2_02_0001",
+        "es_b2_02_0002",
+        "es_b2_02_0003",
+        "es_b2_02_0004",
+        "es_b2_02_0005",
+        "es_b2_02_0006"
+      ],
+      "totalCards": 6,
+      "version": 1
+    },
+    {
+      "id": "es-professional-writing-001",
+      "title": {
+        "en": "Professional Writing",
+        "ro": "Scriere profesională",
+        "tr": "Profesyonel Yazım",
+        "fr": "Écriture professionnelle",
+        "it": "Scrittura professionale",
+        "es": "Escritura profesional",
+        "de": "Professionelles Schreiben",
+        "pl": "Profesjonalne pisanie",
+        "ar": "الكتابة المهنية",
+        "nl": "Professioneel schrijven",
+        "fi": "Ammattimainen kirjoittaminen",
+        "sv": "Professionellt skrivande"
+      },
+      "description": {
+        "en": "Practical professional writing sentences in Español.",
+        "ro": "Propoziții practice {scenariu} în {limbă}.",
+        "tr": "Türkçe dilinde pratik {senaryo} cümleleri.",
+        "fr": "Phrases pratiques de {scénario} en {langue}.",
+        "it": "Frasi pratiche sullo scrittura professionale in {lingua}.",
+        "es": "Oraciones prácticas de {escenario} en {idioma}.",
+        "de": "Praktische {Scenario}-Sätze in {Sprache}.",
+        "pl": "Praktyczne zdania w {scenariuszu} w języku {język}.",
+        "ar": "جمل {سيناريو} عملية باللغة {اللغة}.",
+        "nl": "Praktische professioneel schrijven zinnen in {taal}.",
+        "fi": "Käytännön ammattimainen kirjoittaminen lauseita Suomi.",
+        "sv": "Praktiska professionellt skrivande meningar på {språk}."
+      },
+      "targetLanguage": "es",
+      "supportedExplanationLanguages": [
+        "ro",
+        "en",
+        "tr",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "pl",
+        "ar",
+        "nl",
+        "fi",
+        "sv"
+      ],
+      "level": "B2",
+      "category": "professional-writing",
+      "tags": [
+        "professional-writing",
+        "b2",
+        "scenario-based"
+      ],
+      "cardIds": [
+        "es_b2_03_0001",
+        "es_b2_03_0002",
+        "es_b2_03_0003",
+        "es_b2_03_0004",
+        "es_b2_03_0005",
+        "es_b2_03_0006"
+      ],
+      "totalCards": 6,
+      "version": 1
+    },
+    {
+      "id": "es-social-issues-001",
+      "title": {
+        "en": "Social Issues",
+        "ro": "Probleme sociale",
+        "tr": "Sosyal Sorunlar",
+        "fr": "Questions sociales",
+        "it": "Questioni sociali",
+        "es": "Problemas sociales",
+        "de": "Soziale Probleme",
+        "pl": "Problemy społeczne",
+        "ar": "القضايا الاجتماعية",
+        "nl": "Sociale kwesties",
+        "fi": "Sosiaaliset kysymykset",
+        "sv": "Sociala frågor"
+      },
+      "description": {
+        "en": "Practical social issues sentences in Español.",
+        "ro": "Propoziții practice {scenariu} în {limbă}.",
+        "tr": "Türkçe dilinde pratik {senaryo} cümleleri.",
+        "fr": "Phrases pratiques de {scénario} en {langue}.",
+        "it": "Frasi pratiche sullo questioni sociali in {lingua}.",
+        "es": "Oraciones prácticas de {escenario} en {idioma}.",
+        "de": "Praktische {Scenario}-Sätze in {Sprache}.",
+        "pl": "Praktyczne zdania w {scenariuszu} w języku {język}.",
+        "ar": "جمل {سيناريو} عملية باللغة {اللغة}.",
+        "nl": "Praktische sociale kwesties zinnen in {taal}.",
+        "fi": "Käytännön sosiaaliset kysymykset lauseita Suomi.",
+        "sv": "Praktiska sociala frågor meningar på {språk}."
+      },
+      "targetLanguage": "es",
+      "supportedExplanationLanguages": [
+        "ro",
+        "en",
+        "tr",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "pl",
+        "ar",
+        "nl",
+        "fi",
+        "sv"
+      ],
+      "level": "B2",
+      "category": "social-issues",
+      "tags": [
+        "social-issues",
+        "b2",
+        "scenario-based"
+      ],
+      "cardIds": [
+        "es_b2_04_0001",
+        "es_b2_04_0002",
+        "es_b2_04_0003",
+        "es_b2_04_0004",
+        "es_b2_04_0005",
+        "es_b2_04_0006"
+      ],
+      "totalCards": 6,
+      "version": 1
+    },
+    {
+      "id": "es-technology-society-001",
+      "title": {
+        "en": "Technology & Society",
+        "ro": "Tehnologie și societate",
+        "tr": "Teknoloji ve Toplum",
+        "fr": "Technologie & Société",
+        "it": "Tecnologia e società",
+        "es": "Tecnología y sociedad",
+        "de": "Technologie & Gesellschaft",
+        "pl": "Technologia i społeczeństwo",
+        "ar": "التكنولوجيا والمجتمع",
+        "nl": "Technologie & Maatschappij",
+        "fi": "Tekniikka ja yhteiskunta",
+        "sv": "Teknik & Samhälle"
+      },
+      "description": {
+        "en": "Practical technology & society sentences in Español.",
+        "ro": "Propoziții practice {scenariu} în {limbă}.",
+        "tr": "Türkçe dilinde pratik {senaryo} cümleleri.",
+        "fr": "Phrases pratiques de {scénario} en {langue}.",
+        "it": "Frasi pratiche sullo tecnologia e società in {lingua}.",
+        "es": "Oraciones prácticas de {escenario} en {idioma}.",
+        "de": "Praktische {Scenario}-Sätze in {Sprache}.",
+        "pl": "Praktyczne zdania w {scenariuszu} w języku {język}.",
+        "ar": "جمل {سيناريو} عملية باللغة {اللغة}.",
+        "nl": "Praktische technologie & maatschappij zinnen in {taal}.",
+        "fi": "Käytännön tekniikka ja yhteiskunta lauseita Suomi.",
+        "sv": "Praktiska teknik & samhälle meningar på {språk}."
+      },
+      "targetLanguage": "es",
+      "supportedExplanationLanguages": [
+        "ro",
+        "en",
+        "tr",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "pl",
+        "ar",
+        "nl",
+        "fi",
+        "sv"
+      ],
+      "level": "B2",
+      "category": "technology-society",
+      "tags": [
+        "technology-society",
+        "b2",
+        "scenario-based"
+      ],
+      "cardIds": [
+        "es_b2_05_0001",
+        "es_b2_05_0002",
+        "es_b2_05_0003",
+        "es_b2_05_0004",
+        "es_b2_05_0005",
+        "es_b2_05_0006"
+      ],
+      "totalCards": 6,
+      "version": 1
+    },
+    {
+      "id": "es-cultural-insights-001",
+      "title": {
+        "en": "Cultural Insights",
+        "ro": "Perspective culturale",
+        "tr": "Kültürel Bilgiler",
+        "fr": "Aperçus culturels",
+        "it": "Approfondimenti culturali",
+        "es": "Perspectivas culturales",
+        "de": "Kulturelle Einblicke",
+        "pl": "Spostrzeżenia kulturowe",
+        "ar": "رؤى ثقافية",
+        "nl": "Culturele inzichten",
+        "fi": "Cultural Insights",
+        "sv": "Kulturella insikter"
+      },
+      "description": {
+        "en": "Practical cultural insights sentences in Español.",
+        "ro": "Propoziții practice {scenariu} în {limbă}.",
+        "tr": "Türkçe dilinde pratik {senaryo} cümleleri.",
+        "fr": "Phrases pratiques de {scénario} en {langue}.",
+        "it": "Frasi pratiche sullo approfondimenti culturali in {lingua}.",
+        "es": "Oraciones prácticas de {escenario} en {idioma}.",
+        "de": "Praktische {Scenario}-Sätze in {Sprache}.",
+        "pl": "Praktyczne zdania w {scenariuszu} w języku {język}.",
+        "ar": "جمل {سيناريو} عملية باللغة {اللغة}.",
+        "nl": "Praktische culturele inzichten zinnen in {taal}.",
+        "fi": "Käytännön cultural insights lauseita Suomi.",
+        "sv": "Praktiska kulturella insikter meningar på {språk}."
+      },
+      "targetLanguage": "es",
+      "supportedExplanationLanguages": [
+        "ro",
+        "en",
+        "tr",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "pl",
+        "ar",
+        "nl",
+        "fi",
+        "sv"
+      ],
+      "level": "B2",
+      "category": "cultural-insights",
+      "tags": [
+        "cultural-insights",
+        "b2",
+        "scenario-based"
+      ],
+      "cardIds": [
+        "es_b2_06_0001",
+        "es_b2_06_0002",
+        "es_b2_06_0003",
+        "es_b2_06_0004",
+        "es_b2_06_0005",
+        "es_b2_06_0006"
+      ],
+      "totalCards": 6,
+      "version": 1
+    },
+    {
+      "id": "es-grammar-b2-001",
+      "title": {
+        "en": "Grammar through Sentences",
+        "ro": "Gramatica prin propoziții",
+        "tr": "Cümleler aracılığıyla Dilbilgisi",
+        "fr": "La grammaire à travers les phrases",
+        "it": "Grammatica attraverso le frasi",
+        "es": "Gramática a través de oraciones",
+        "de": "Grammatik durch Sätze",
+        "pl": "Gramatyka poprzez zdania",
+        "ar": "القواعد من خلال الجمل",
+        "nl": "Grammatica door zinnen",
+        "fi": "Kielioppi lauseiden kautta",
+        "sv": "Grammatik genom meningar"
+      },
+      "description": {
+        "en": "Practical grammar sentences in Español.",
+        "ro": "Propoziții gramaticale practice în {limbă}.",
+        "tr": "Türkçe dilinde pratik dilbilgisi cümleleri.",
+        "fr": "Phrases de grammaire pratiques en {langue}.",
+        "it": "Frasi pratiche di grammatica in {lingua}.",
+        "es": "Oraciones prácticas de gramática en {idioma}.",
+        "de": "Praktische Grammatiksätze in {Sprache}.",
+        "pl": "Praktyczne zdania gramatyczne w języku {język}.",
+        "ar": "الجمل النحوية العملية في {اللغة}.",
+        "nl": "Praktische grammaticale zinnen in {taal}.",
+        "fi": "Käytännön kielioppilauseita kielellä Suomi.",
+        "sv": "Praktiska grammatiska meningar på {språk}."
+      },
+      "targetLanguage": "es",
+      "supportedExplanationLanguages": [
+        "ro",
+        "en",
+        "tr",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "pl",
+        "ar",
+        "nl",
+        "fi",
+        "sv"
+      ],
+      "level": "B2",
+      "category": "grammar",
+      "tags": [
+        "grammar",
+        "b2",
+        "scenario-based"
+      ],
+      "cardIds": [
+        "es_grammar_b2_0001",
+        "es_grammar_b2_0002",
+        "es_grammar_b2_0003",
+        "es_grammar_b2_0004",
+        "es_grammar_b2_0005",
+        "es_grammar_b2_0006"
+      ],
+      "totalCards": 6,
+      "version": 1
+    }
+  ]
+}

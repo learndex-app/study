@@ -1,0 +1,508 @@
+{
+  "decks": [
+    {
+      "id": "es-natural-conversations-001",
+      "title": {
+        "ro": "Conversații naturale",
+        "en": "Natural Conversations",
+        "tr": "Doğal Konuşmalar",
+        "fr": "Conversations naturelles",
+        "it": "Conversazioni naturali",
+        "es": "Conversaciones naturales",
+        "de": "Natürliche Gespräche",
+        "pl": "Naturalne rozmowy",
+        "ar": "المحادثات الطبيعية",
+        "nl": "Natuurlijke gesprekken",
+        "fi": "Luonnolliset keskustelut",
+        "sv": "Naturliga samtal"
+      },
+      "description": {
+        "ro": "Propoziții practice pentru conversații naturale în Română.",
+        "en": "Practical natural conversations sentences in English.",
+        "tr": "Türkçe dilinde pratik doğal konuşmalar cümleleri.",
+        "fr": "Des phrases pratiques sur conversations naturelles en Français.",
+        "it": "Frasi pratiche su conversazioni naturali in Italiano.",
+        "es": "Frases prácticas de conversaciones naturales en Español.",
+        "de": "Praktische Sätze für Natürliche Gespräche auf Deutsch.",
+        "pl": "Praktyczne zdania dotyczące naturalne rozmowy w języku Polski.",
+        "ar": "جمل المحادثات الطبيعية العملية باللغة الإنجليزية.",
+        "nl": "Praktische natuurlijke conversatiezinnen in het Engels.",
+        "fi": "Käytännön luonnollisia keskustelulauseita englanniksi.",
+        "sv": "Praktiska naturliga konversationer meningar på engelska."
+      },
+      "targetLanguage": "es",
+      "supportedExplanationLanguages": [
+        "ro",
+        "en",
+        "tr",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "pl",
+        "ar",
+        "nl",
+        "fi",
+        "sv"
+      ],
+      "level": "B1",
+      "category": "natural-conversations",
+      "tags": [
+        "natural-conversations",
+        "b1",
+        "scenario-based"
+      ],
+      "cardIds": [
+        "es_b1_19_0001",
+        "es_b1_19_0002",
+        "es_b1_19_0003",
+        "es_b1_19_0004",
+        "es_b1_19_0005",
+        "es_b1_19_0006"
+      ],
+      "totalCards": 6,
+      "version": 1
+    },
+    {
+      "id": "es-opinions-arguments-001",
+      "title": {
+        "ro": "Opinii și argumente",
+        "en": "Opinions & Arguments",
+        "tr": "Fikirler ve Tartışmalar",
+        "fr": "Opinions et arguments",
+        "it": "Opinioni e argomentazioni",
+        "es": "Opiniones y argumentos",
+        "de": "Meinungen & Argumente",
+        "pl": "Opinie i argumenty",
+        "ar": "الآراء والحجج",
+        "nl": "Meningen en argumenten",
+        "fi": "Mielipiteet & Argumentit",
+        "sv": "Åsikter & argument"
+      },
+      "description": {
+        "ro": "Propoziții practice pentru opinii și argumente în Română.",
+        "en": "Practical opinions & arguments sentences in English.",
+        "tr": "Türkçe dilinde pratik fikirler ve tartışmalar cümleleri.",
+        "fr": "Des phrases pratiques sur opinions et arguments en Français.",
+        "it": "Frasi pratiche su opinioni e argomentazioni in Italiano.",
+        "es": "Frases prácticas de opiniones y argumentos en Español.",
+        "de": "Praktische Sätze für Meinungen & Argumente auf Deutsch.",
+        "pl": "Praktyczne zdania dotyczące opinie i argumenty w języku Polski.",
+        "ar": "آراء عملية وجمل الحجج باللغة الإنجليزية.",
+        "nl": "Praktische meningen en argumentenzinnen in het Engels.",
+        "fi": "Käytännön mielipiteitä ja argumentteja englanniksi.",
+        "sv": "Praktiska åsikter och argument meningar på engelska."
+      },
+      "targetLanguage": "es",
+      "supportedExplanationLanguages": [
+        "ro",
+        "en",
+        "tr",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "pl",
+        "ar",
+        "nl",
+        "fi",
+        "sv"
+      ],
+      "level": "B1",
+      "category": "opinions-arguments",
+      "tags": [
+        "opinions-arguments",
+        "b1",
+        "scenario-based"
+      ],
+      "cardIds": [
+        "es_b1_20_0001",
+        "es_b1_20_0002",
+        "es_b1_20_0003",
+        "es_b1_20_0004",
+        "es_b1_20_0005",
+        "es_b1_20_0006"
+      ],
+      "totalCards": 6,
+      "version": 1
+    },
+    {
+      "id": "es-plans-decisions-001",
+      "title": {
+        "ro": "Planuri și decizii",
+        "en": "Plans & Decisions",
+        "tr": "Planlar ve Kararlar",
+        "fr": "Projets et décisions",
+        "it": "Piani e decisioni",
+        "es": "Planes y decisiones",
+        "de": "Pläne & Entscheidungen",
+        "pl": "Plany i decyzje",
+        "ar": "الخطط والقرارات",
+        "nl": "Plannen & Beslissingen",
+        "fi": "Suunnitelmat & Päätökset",
+        "sv": "Planer & beslut"
+      },
+      "description": {
+        "ro": "Propoziții practice pentru planuri și decizii în Română.",
+        "en": "Practical plans & decisions sentences in English.",
+        "tr": "Türkçe dilinde pratik planlar ve kararlar cümleleri.",
+        "fr": "Des phrases pratiques sur projets et décisions en Français.",
+        "it": "Frasi pratiche su piani e decisioni in Italiano.",
+        "es": "Frases prácticas de planes y decisiones en Español.",
+        "de": "Praktische Sätze für Pläne & Entscheidungen auf Deutsch.",
+        "pl": "Praktyczne zdania dotyczące plany i decyzje w języku Polski.",
+        "ar": "الخطط العملية وجمل القرارات باللغة الإنجليزية.",
+        "nl": "Praktische plannen & beslissingszinnen in het Engels.",
+        "fi": "Käytännön suunnitelmat ja päätökset -lauseet englanniksi.",
+        "sv": "Praktiska planer & beslut meningar på engelska."
+      },
+      "targetLanguage": "es",
+      "supportedExplanationLanguages": [
+        "ro",
+        "en",
+        "tr",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "pl",
+        "ar",
+        "nl",
+        "fi",
+        "sv"
+      ],
+      "level": "B1",
+      "category": "plans-decisions",
+      "tags": [
+        "plans-decisions",
+        "b1",
+        "scenario-based"
+      ],
+      "cardIds": [
+        "es_b1_21_0001",
+        "es_b1_21_0002",
+        "es_b1_21_0003",
+        "es_b1_21_0004",
+        "es_b1_21_0005",
+        "es_b1_21_0006"
+      ],
+      "totalCards": 6,
+      "version": 1
+    },
+    {
+      "id": "es-news-current-life-001",
+      "title": {
+        "ro": "Știri și actualitate",
+        "en": "News & Current Life",
+        "tr": "Haberler ve Gündelik Hayat",
+        "fr": "Actualités et vie contemporaine",
+        "it": "Notizie e vita attuale",
+        "es": "Noticias y actualidad",
+        "de": "Nachrichten & aktuelles Geschehen",
+        "pl": "Aktualności i życie codzienne",
+        "ar": "الأخبار والحياة الحالية",
+        "nl": "Nieuws en actueel leven",
+        "fi": "Uutiset ja nykyinen elämä",
+        "sv": "Nyheter & Aktuellt liv"
+      },
+      "description": {
+        "ro": "Propoziții practice pentru știri și actualitate în Română.",
+        "en": "Practical news & current life sentences in English.",
+        "tr": "Türkçe dilinde pratik haberler ve gündelik hayat cümleleri.",
+        "fr": "Des phrases pratiques sur actualités et vie contemporaine en Français.",
+        "it": "Frasi pratiche su notizie e vita attuale in Italiano.",
+        "es": "Frases prácticas de noticias y actualidad en Español.",
+        "de": "Praktische Sätze für Nachrichten & aktuelles Geschehen auf Deutsch.",
+        "pl": "Praktyczne zdania dotyczące aktualności i życie codzienne w języku Polski.",
+        "ar": "الأخبار العملية والجمل المؤبدة الحالية باللغة الإنجليزية.",
+        "nl": "Praktisch nieuws en actuele levenslange gevangenisstraffen in het Engels.",
+        "fi": "Käytännön uutisia ja ajankohtaisia elinkautisia englanniksi.",
+        "sv": "Praktiska nyheter och aktuella livstidsdomar på engelska."
+      },
+      "targetLanguage": "es",
+      "supportedExplanationLanguages": [
+        "ro",
+        "en",
+        "tr",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "pl",
+        "ar",
+        "nl",
+        "fi",
+        "sv"
+      ],
+      "level": "B1",
+      "category": "news-current-life",
+      "tags": [
+        "news-current-life",
+        "b1",
+        "scenario-based"
+      ],
+      "cardIds": [
+        "es_b1_22_0001",
+        "es_b1_22_0002",
+        "es_b1_22_0003",
+        "es_b1_22_0004",
+        "es_b1_22_0005",
+        "es_b1_22_0006"
+      ],
+      "totalCards": 6,
+      "version": 1
+    },
+    {
+      "id": "es-explaining-storytelling-001",
+      "title": {
+        "ro": "Explicații și povestiri",
+        "en": "Explaining & Storytelling",
+        "tr": "Anlatım ve Hikâye Anlatıcılığı",
+        "fr": "Expliquer et raconter des histoires",
+        "it": "Spiegazioni e racconti",
+        "es": "Explicaciones y narración de historias",
+        "de": "Erklärungen & Geschichten",
+        "pl": "Wyjaśnianie i opowiadanie",
+        "ar": "الشرح والقصة",
+        "nl": "Uitleggen en verhalen vertellen",
+        "fi": "Selittäminen & Tarinoiden kertominen",
+        "sv": "Förklara & berätta"
+      },
+      "description": {
+        "ro": "Propoziții practice pentru explicații și povestiri în Română.",
+        "en": "Practical explaining & storytelling sentences in English.",
+        "tr": "Türkçe dilinde pratik anlatım ve hikâye anlatıcılığı cümleleri.",
+        "fr": "Des phrases pratiques sur expliquer et raconter des histoires en Français.",
+        "it": "Frasi pratiche su spiegazioni e racconti in Italiano.",
+        "es": "Frases prácticas de explicaciones y narración de historias en Español.",
+        "de": "Praktische Sätze für Erklärungen & Geschichten auf Deutsch.",
+        "pl": "Praktyczne zdania dotyczące wyjaśnianie i opowiadanie w języku Polski.",
+        "ar": "شرح عملي وجمل قصصية باللغة الإنجليزية.",
+        "nl": "Praktische uitleg- en vertelzinnen in het Engels.",
+        "fi": "Käytännön selitys- ja tarinankerrontalauseita englanniksi.",
+        "sv": "Praktiska förklarande och berättande meningar på engelska."
+      },
+      "targetLanguage": "es",
+      "supportedExplanationLanguages": [
+        "ro",
+        "en",
+        "tr",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "pl",
+        "ar",
+        "nl",
+        "fi",
+        "sv"
+      ],
+      "level": "B1",
+      "category": "explaining-storytelling",
+      "tags": [
+        "explaining-storytelling",
+        "b1",
+        "scenario-based"
+      ],
+      "cardIds": [
+        "es_b1_23_0001",
+        "es_b1_23_0002",
+        "es_b1_23_0003",
+        "es_b1_23_0004",
+        "es_b1_23_0005",
+        "es_b1_23_0006"
+      ],
+      "totalCards": 6,
+      "version": 1
+    },
+    {
+      "id": "es-advanced-bureaucracy-001",
+      "title": {
+        "ro": "Birocrație avansată",
+        "en": "Advanced Bureaucracy",
+        "tr": "İleri Düzey Bürokrasi",
+        "fr": "Démarches administratives avancées",
+        "it": "Burocrazia avanzata",
+        "es": "Burocracia avanzada",
+        "de": "Fortgeschrittene Bürokratie",
+        "pl": "Biurokracja – poziom zaawansowany",
+        "ar": "البيروقراطية المتقدمة",
+        "nl": "Geavanceerde bureaucratie",
+        "fi": "Edistynyt byrokratia",
+        "sv": "Avancerad byråkrati"
+      },
+      "description": {
+        "ro": "Propoziții practice pentru birocrație avansată în Română.",
+        "en": "Practical advanced bureaucracy sentences in English.",
+        "tr": "Türkçe dilinde pratik i̇leri düzey bürokrasi cümleleri.",
+        "fr": "Des phrases pratiques sur démarches administratives avancées en Français.",
+        "it": "Frasi pratiche su burocrazia avanzata in Italiano.",
+        "es": "Frases prácticas de burocracia avanzada en Español.",
+        "de": "Praktische Sätze für Fortgeschrittene Bürokratie auf Deutsch.",
+        "pl": "Praktyczne zdania dotyczące biurokracja – poziom zaawansowany w języku Polski.",
+        "ar": "جمل بيروقراطية عملية متقدمة باللغة الانجليزية.",
+        "nl": "Praktische geavanceerde bureaucratische zinnen in het Engels.",
+        "fi": "Käytännön edistyneitä byrokratialauseita englanniksi.",
+        "sv": "Praktiska avancerade byråkratimeningar på engelska."
+      },
+      "targetLanguage": "es",
+      "supportedExplanationLanguages": [
+        "ro",
+        "en",
+        "tr",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "pl",
+        "ar",
+        "nl",
+        "fi",
+        "sv"
+      ],
+      "level": "B1",
+      "category": "advanced-bureaucracy",
+      "tags": [
+        "advanced-bureaucracy",
+        "b1",
+        "scenario-based"
+      ],
+      "cardIds": [
+        "es_b1_24_0001",
+        "es_b1_24_0002",
+        "es_b1_24_0003",
+        "es_b1_24_0004",
+        "es_b1_24_0005",
+        "es_b1_24_0006"
+      ],
+      "totalCards": 6,
+      "version": 1
+    },
+    {
+      "id": "es-grammar-b1-001",
+      "title": {
+        "ro": "Gramatică prin propoziții",
+        "en": "Grammar through Sentences",
+        "tr": "Cümlelerle Gramer",
+        "fr": "Grammaire par les phrases",
+        "it": "Grammatica attraverso le frasi",
+        "es": "Gramática a través de oraciones",
+        "de": "Grammatik durch Sätze",
+        "pl": "Gramatyka przez zdania",
+        "ar": "القواعد من خلال الجمل",
+        "nl": "Grammatica door zinnen",
+        "fi": "Kielioppi lauseiden kautta",
+        "sv": "Grammatik genom meningar"
+      },
+      "description": {
+        "ro": "Propoziții practice de gramatică în Română.",
+        "en": "Practical grammar sentences in English.",
+        "tr": "Türkçe dilinde cümlelerle pratik gramer.",
+        "fr": "Des phrases pratiques de grammaire en Français.",
+        "it": "Frasi pratiche di grammatica in Italiano.",
+        "es": "Frases prácticas de gramática en Español.",
+        "de": "Praktische Grammatik-Sätze auf Deutsch.",
+        "pl": "Praktyczne zdania gramatyczne w języku Polski.",
+        "ar": "الجمل النحوية العملية باللغة الإنجليزية.",
+        "nl": "Praktische grammaticale zinnen in het Engels.",
+        "fi": "Käytännön kielioppilauseita englanniksi.",
+        "sv": "Praktiska grammatiska meningar på engelska."
+      },
+      "targetLanguage": "es",
+      "supportedExplanationLanguages": [
+        "ro",
+        "en",
+        "tr",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "pl",
+        "ar",
+        "nl",
+        "fi",
+        "sv"
+      ],
+      "level": "B1",
+      "category": "grammar",
+      "tags": [
+        "grammar",
+        "b1",
+        "scenario-based"
+      ],
+      "cardIds": [
+        "es_grammar_b1_0001",
+        "es_grammar_b1_0002",
+        "es_grammar_b1_0003",
+        "es_grammar_b1_0004",
+        "es_grammar_b1_0005",
+        "es_grammar_b1_0006"
+      ],
+      "totalCards": 6,
+      "version": 1
+    },
+    {
+      "id": "es-technology-internet-001",
+      "title": {
+        "en": "Technology & Internet",
+        "ro": "Tehnologie și Internet",
+        "tr": "Teknoloji ve İnternet",
+        "fr": "Technologie et Internet",
+        "it": "Tecnologia e Internet",
+        "es": "Tecnología e Internet",
+        "de": "Technologie & Internet",
+        "pl": "Technologia i Internet",
+        "ar": "التكنولوجيا والإنترنت",
+        "nl": "Technologie & internet",
+        "fi": "Tekniikka ja Internet",
+        "sv": "Teknik & Internet"
+      },
+      "description": {
+        "en": "Practical technology & internet sentences in Español.",
+        "ro": "Propoziții practice {scenariu} în {limbă}.",
+        "tr": "Türkçe dilinde pratik {senaryo} cümleleri.",
+        "fr": "Phrases pratiques de {scénario} en {langue}.",
+        "it": "Frasi pratiche sullo tecnologia e internet in {lingua}.",
+        "es": "Oraciones prácticas de {escenario} en {idioma}.",
+        "de": "Praktische {Scenario}-Sätze in {Sprache}.",
+        "pl": "Praktyczne zdania w {scenariuszu} w języku {język}.",
+        "ar": "جمل {سيناريو} عملية باللغة {اللغة}.",
+        "nl": "Praktische technologie & internet zinnen in {taal}.",
+        "fi": "Käytännön tekniikka ja internet lauseita Suomi.",
+        "sv": "Praktiska teknik & internet meningar på {språk}."
+      },
+      "targetLanguage": "es",
+      "supportedExplanationLanguages": [
+        "ro",
+        "en",
+        "tr",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "pl",
+        "ar",
+        "nl",
+        "fi",
+        "sv"
+      ],
+      "level": "B1",
+      "category": "technology-internet",
+      "tags": [
+        "technology-internet",
+        "b1",
+        "scenario-based"
+      ],
+      "cardIds": [
+        "es_b1_07_0001",
+        "es_b1_07_0002",
+        "es_b1_07_0003",
+        "es_b1_07_0004",
+        "es_b1_07_0005",
+        "es_b1_07_0006"
+      ],
+      "totalCards": 6,
+      "version": 1
+    }
+  ]
+}
