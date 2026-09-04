@@ -1,0 +1,508 @@
+{
+  "decks": [
+    {
+      "id": "nl-natural-conversations-001",
+      "title": {
+        "en": "Natural Conversations",
+        "ro": "Conversații naturale",
+        "tr": "Doğal Konuşmalar",
+        "fr": "Conversations naturelles",
+        "it": "Conversazioni naturali",
+        "es": "Conversaciones naturales",
+        "de": "Natürliche Gespräche",
+        "pl": "Naturalne rozmowy",
+        "ar": "المحادثات الطبيعية",
+        "nl": "Natuurlijke gesprekken",
+        "fi": "Luonnolliset keskustelut",
+        "sv": "Naturliga samtal"
+      },
+      "description": {
+        "en": "Practical natural conversations sentences in Nederlands.",
+        "ro": "Propoziții practice {scenariu} în {limbă}.",
+        "tr": "Türkçe dilinde pratik {senaryo} cümleleri.",
+        "fr": "Phrases pratiques de {scénario} en {langue}.",
+        "it": "Frasi pratiche sullo conversazioni naturali in {lingua}.",
+        "es": "Oraciones prácticas de {escenario} en {idioma}.",
+        "de": "Praktische {Scenario}-Sätze in {Sprache}.",
+        "pl": "Praktyczne zdania w {scenariuszu} w języku {język}.",
+        "ar": "جمل {سيناريو} عملية باللغة {اللغة}.",
+        "nl": "Praktische natuurlijke gesprekken zinnen in {taal}.",
+        "fi": "Käytännön luonnolliset keskustelut lauseita Suomi.",
+        "sv": "Praktiska naturliga samtal meningar på {språk}."
+      },
+      "targetLanguage": "nl",
+      "supportedExplanationLanguages": [
+        "ro",
+        "en",
+        "tr",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "pl",
+        "ar",
+        "nl",
+        "fi",
+        "sv"
+      ],
+      "level": "B1",
+      "category": "natural-conversations",
+      "tags": [
+        "natural-conversations",
+        "b1",
+        "scenario-based"
+      ],
+      "cardIds": [
+        "nl_b1_01_0001",
+        "nl_b1_01_0002",
+        "nl_b1_01_0003",
+        "nl_b1_01_0004",
+        "nl_b1_01_0005",
+        "nl_b1_01_0006"
+      ],
+      "totalCards": 6,
+      "version": 1
+    },
+    {
+      "id": "nl-opinions-arguments-001",
+      "title": {
+        "en": "Opinions & Arguments",
+        "ro": "Opinii și argumente",
+        "tr": "Görüşler ve Tartışmalar",
+        "fr": "Opinions et arguments",
+        "it": "Opinioni e argomenti",
+        "es": "Opiniones y argumentos",
+        "de": "Meinungen und Argumente",
+        "pl": "Opinie i argumenty",
+        "ar": "الآراء والحجج",
+        "nl": "Meningen en argumenten",
+        "fi": "Mielipiteet & Argumentit",
+        "sv": "Åsikter & argument"
+      },
+      "description": {
+        "en": "Practical opinions & arguments sentences in Nederlands.",
+        "ro": "Propoziții practice {scenariu} în {limbă}.",
+        "tr": "Türkçe dilinde pratik {senaryo} cümleleri.",
+        "fr": "Phrases pratiques de {scénario} en {langue}.",
+        "it": "Frasi pratiche sullo opinioni e argomenti in {lingua}.",
+        "es": "Oraciones prácticas de {escenario} en {idioma}.",
+        "de": "Praktische {Scenario}-Sätze in {Sprache}.",
+        "pl": "Praktyczne zdania w {scenariuszu} w języku {język}.",
+        "ar": "جمل {سيناريو} عملية باللغة {اللغة}.",
+        "nl": "Praktische meningen en argumenten zinnen in {taal}.",
+        "fi": "Käytännön mielipiteet & argumentit lauseita Suomi.",
+        "sv": "Praktiska åsikter & argument meningar på {språk}."
+      },
+      "targetLanguage": "nl",
+      "supportedExplanationLanguages": [
+        "ro",
+        "en",
+        "tr",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "pl",
+        "ar",
+        "nl",
+        "fi",
+        "sv"
+      ],
+      "level": "B1",
+      "category": "opinions-arguments",
+      "tags": [
+        "opinions-arguments",
+        "b1",
+        "scenario-based"
+      ],
+      "cardIds": [
+        "nl_b1_02_0001",
+        "nl_b1_02_0002",
+        "nl_b1_02_0003",
+        "nl_b1_02_0004",
+        "nl_b1_02_0005",
+        "nl_b1_02_0006"
+      ],
+      "totalCards": 6,
+      "version": 1
+    },
+    {
+      "id": "nl-plans-decisions-001",
+      "title": {
+        "en": "Plans & Decisions",
+        "ro": "Planuri și decizii",
+        "tr": "Planlar ve Kararlar",
+        "fr": "Plans et décisions",
+        "it": "Piani e decisioni",
+        "es": "Planes y decisiones",
+        "de": "Pläne und Entscheidungen",
+        "pl": "Plany i decyzje",
+        "ar": "الخطط والقرارات",
+        "nl": "Plannen & Beslissingen",
+        "fi": "Suunnitelmat & Päätökset",
+        "sv": "Planer & beslut"
+      },
+      "description": {
+        "en": "Practical plans & decisions sentences in Nederlands.",
+        "ro": "Propoziții practice {scenariu} în {limbă}.",
+        "tr": "Türkçe dilinde pratik {senaryo} cümleleri.",
+        "fr": "Phrases pratiques de {scénario} en {langue}.",
+        "it": "Frasi pratiche sullo piani e decisioni in {lingua}.",
+        "es": "Oraciones prácticas de {escenario} en {idioma}.",
+        "de": "Praktische {Scenario}-Sätze in {Sprache}.",
+        "pl": "Praktyczne zdania w {scenariuszu} w języku {język}.",
+        "ar": "جمل {سيناريو} عملية باللغة {اللغة}.",
+        "nl": "Praktische plannen & beslissingen zinnen in {taal}.",
+        "fi": "Käytännön suunnitelmat & päätökset lauseita Suomi.",
+        "sv": "Praktiska planer & beslut meningar på {språk}."
+      },
+      "targetLanguage": "nl",
+      "supportedExplanationLanguages": [
+        "ro",
+        "en",
+        "tr",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "pl",
+        "ar",
+        "nl",
+        "fi",
+        "sv"
+      ],
+      "level": "B1",
+      "category": "plans-decisions",
+      "tags": [
+        "plans-decisions",
+        "b1",
+        "scenario-based"
+      ],
+      "cardIds": [
+        "nl_b1_03_0001",
+        "nl_b1_03_0002",
+        "nl_b1_03_0003",
+        "nl_b1_03_0004",
+        "nl_b1_03_0005",
+        "nl_b1_03_0006"
+      ],
+      "totalCards": 6,
+      "version": 1
+    },
+    {
+      "id": "nl-news-current-life-001",
+      "title": {
+        "en": "News & Current Life",
+        "ro": "Știri și viață curentă",
+        "tr": "Haberler ve Güncel Hayat",
+        "fr": "Actualités et vie actuelle",
+        "it": "Notizie e vita attuale",
+        "es": "Noticias y vida actual",
+        "de": "Nachrichten und aktuelles Leben",
+        "pl": "Wiadomości i życie bieżące",
+        "ar": "الأخبار والحياة الحالية",
+        "nl": "Nieuws en actueel leven",
+        "fi": "Uutiset ja nykyinen elämä",
+        "sv": "Nyheter & Aktuellt liv"
+      },
+      "description": {
+        "en": "Practical news & current life sentences in Nederlands.",
+        "ro": "Propoziții practice {scenariu} în {limbă}.",
+        "tr": "Türkçe dilinde pratik {senaryo} cümleleri.",
+        "fr": "Phrases pratiques de {scénario} en {langue}.",
+        "it": "Frasi pratiche sullo notizie e vita attuale in {lingua}.",
+        "es": "Oraciones prácticas de {escenario} en {idioma}.",
+        "de": "Praktische {Scenario}-Sätze in {Sprache}.",
+        "pl": "Praktyczne zdania w {scenariuszu} w języku {język}.",
+        "ar": "جمل {سيناريو} عملية باللغة {اللغة}.",
+        "nl": "Praktische nieuws en actueel leven zinnen in {taal}.",
+        "fi": "Käytännön uutiset ja nykyinen elämä lauseita Suomi.",
+        "sv": "Praktiska nyheter & aktuellt liv meningar på {språk}."
+      },
+      "targetLanguage": "nl",
+      "supportedExplanationLanguages": [
+        "ro",
+        "en",
+        "tr",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "pl",
+        "ar",
+        "nl",
+        "fi",
+        "sv"
+      ],
+      "level": "B1",
+      "category": "news-current-life",
+      "tags": [
+        "news-current-life",
+        "b1",
+        "scenario-based"
+      ],
+      "cardIds": [
+        "nl_b1_04_0001",
+        "nl_b1_04_0002",
+        "nl_b1_04_0003",
+        "nl_b1_04_0004",
+        "nl_b1_04_0005",
+        "nl_b1_04_0006"
+      ],
+      "totalCards": 6,
+      "version": 1
+    },
+    {
+      "id": "nl-explaining-storytelling-001",
+      "title": {
+        "en": "Explaining & Storytelling",
+        "ro": "Explicarea și povestirea",
+        "tr": "Açıklama ve Hikaye Anlatma",
+        "fr": "Expliquer et raconter des histoires",
+        "it": "Spiegare e raccontare storie",
+        "es": "Explicación y narración",
+        "de": "Erklären und Geschichten erzählen",
+        "pl": "Wyjaśnianie i opowiadanie historii",
+        "ar": "الشرح والقصة",
+        "nl": "Uitleggen en verhalen vertellen",
+        "fi": "Selittäminen & Tarinoiden kertominen",
+        "sv": "Förklara & berätta"
+      },
+      "description": {
+        "en": "Practical explaining & storytelling sentences in Nederlands.",
+        "ro": "Propoziții practice {scenariu} în {limbă}.",
+        "tr": "Türkçe dilinde pratik {senaryo} cümleleri.",
+        "fr": "Phrases pratiques de {scénario} en {langue}.",
+        "it": "Frasi pratiche sullo spiegare e raccontare storie in {lingua}.",
+        "es": "Oraciones prácticas de {escenario} en {idioma}.",
+        "de": "Praktische {Scenario}-Sätze in {Sprache}.",
+        "pl": "Praktyczne zdania w {scenariuszu} w języku {język}.",
+        "ar": "جمل {سيناريو} عملية باللغة {اللغة}.",
+        "nl": "Praktische uitleggen en verhalen vertellen zinnen in {taal}.",
+        "fi": "Käytännön selittäminen & tarinoiden kertominen lauseita Suomi.",
+        "sv": "Praktiska förklara & berätta meningar på {språk}."
+      },
+      "targetLanguage": "nl",
+      "supportedExplanationLanguages": [
+        "ro",
+        "en",
+        "tr",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "pl",
+        "ar",
+        "nl",
+        "fi",
+        "sv"
+      ],
+      "level": "B1",
+      "category": "explaining-storytelling",
+      "tags": [
+        "explaining-storytelling",
+        "b1",
+        "scenario-based"
+      ],
+      "cardIds": [
+        "nl_b1_05_0001",
+        "nl_b1_05_0002",
+        "nl_b1_05_0003",
+        "nl_b1_05_0004",
+        "nl_b1_05_0005",
+        "nl_b1_05_0006"
+      ],
+      "totalCards": 6,
+      "version": 1
+    },
+    {
+      "id": "nl-advanced-bureaucracy-001",
+      "title": {
+        "en": "Advanced Bureaucracy",
+        "ro": "Birocrație avansată",
+        "tr": "Gelişmiş Bürokrasi",
+        "fr": "Bureaucratie avancée",
+        "it": "Burocrazia avanzata",
+        "es": "Burocracia avanzada",
+        "de": "Fortgeschrittene Bürokratie",
+        "pl": "Zaawansowana biurokracja",
+        "ar": "البيروقراطية المتقدمة",
+        "nl": "Geavanceerde bureaucratie",
+        "fi": "Edistynyt byrokratia",
+        "sv": "Avancerad byråkrati"
+      },
+      "description": {
+        "en": "Practical advanced bureaucracy sentences in Nederlands.",
+        "ro": "Propoziții practice {scenariu} în {limbă}.",
+        "tr": "Türkçe dilinde pratik {senaryo} cümleleri.",
+        "fr": "Phrases pratiques de {scénario} en {langue}.",
+        "it": "Frasi pratiche sullo burocrazia avanzata in {lingua}.",
+        "es": "Oraciones prácticas de {escenario} en {idioma}.",
+        "de": "Praktische {Scenario}-Sätze in {Sprache}.",
+        "pl": "Praktyczne zdania w {scenariuszu} w języku {język}.",
+        "ar": "جمل {سيناريو} عملية باللغة {اللغة}.",
+        "nl": "Praktische geavanceerde bureaucratie zinnen in {taal}.",
+        "fi": "Käytännön edistynyt byrokratia lauseita Suomi.",
+        "sv": "Praktiska avancerad byråkrati meningar på {språk}."
+      },
+      "targetLanguage": "nl",
+      "supportedExplanationLanguages": [
+        "ro",
+        "en",
+        "tr",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "pl",
+        "ar",
+        "nl",
+        "fi",
+        "sv"
+      ],
+      "level": "B1",
+      "category": "advanced-bureaucracy",
+      "tags": [
+        "advanced-bureaucracy",
+        "b1",
+        "scenario-based"
+      ],
+      "cardIds": [
+        "nl_b1_06_0001",
+        "nl_b1_06_0002",
+        "nl_b1_06_0003",
+        "nl_b1_06_0004",
+        "nl_b1_06_0005",
+        "nl_b1_06_0006"
+      ],
+      "totalCards": 6,
+      "version": 1
+    },
+    {
+      "id": "nl-technology-internet-001",
+      "title": {
+        "en": "Technology & Internet",
+        "ro": "Tehnologie și Internet",
+        "tr": "Teknoloji ve İnternet",
+        "fr": "Technologie et Internet",
+        "it": "Tecnologia e Internet",
+        "es": "Tecnología e Internet",
+        "de": "Technologie & Internet",
+        "pl": "Technologia i Internet",
+        "ar": "التكنولوجيا والإنترنت",
+        "nl": "Technologie & internet",
+        "fi": "Tekniikka ja Internet",
+        "sv": "Teknik & Internet"
+      },
+      "description": {
+        "en": "Practical technology & internet sentences in Nederlands.",
+        "ro": "Propoziții practice {scenariu} în {limbă}.",
+        "tr": "Türkçe dilinde pratik {senaryo} cümleleri.",
+        "fr": "Phrases pratiques de {scénario} en {langue}.",
+        "it": "Frasi pratiche sullo tecnologia e internet in {lingua}.",
+        "es": "Oraciones prácticas de {escenario} en {idioma}.",
+        "de": "Praktische {Scenario}-Sätze in {Sprache}.",
+        "pl": "Praktyczne zdania w {scenariuszu} w języku {język}.",
+        "ar": "جمل {سيناريو} عملية باللغة {اللغة}.",
+        "nl": "Praktische technologie & internet zinnen in {taal}.",
+        "fi": "Käytännön tekniikka ja internet lauseita Suomi.",
+        "sv": "Praktiska teknik & internet meningar på {språk}."
+      },
+      "targetLanguage": "nl",
+      "supportedExplanationLanguages": [
+        "ro",
+        "en",
+        "tr",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "pl",
+        "ar",
+        "nl",
+        "fi",
+        "sv"
+      ],
+      "level": "B1",
+      "category": "technology-internet",
+      "tags": [
+        "technology-internet",
+        "b1",
+        "scenario-based"
+      ],
+      "cardIds": [
+        "nl_b1_07_0001",
+        "nl_b1_07_0002",
+        "nl_b1_07_0003",
+        "nl_b1_07_0004",
+        "nl_b1_07_0005",
+        "nl_b1_07_0006"
+      ],
+      "totalCards": 6,
+      "version": 1
+    },
+    {
+      "id": "nl-grammar-b1-001",
+      "title": {
+        "en": "Grammar through Sentences",
+        "ro": "Gramatica prin propoziții",
+        "tr": "Cümleler aracılığıyla Dilbilgisi",
+        "fr": "La grammaire à travers les phrases",
+        "it": "Grammatica attraverso le frasi",
+        "es": "Gramática a través de oraciones",
+        "de": "Grammatik durch Sätze",
+        "pl": "Gramatyka poprzez zdania",
+        "ar": "القواعد من خلال الجمل",
+        "nl": "Grammatica door zinnen",
+        "fi": "Kielioppi lauseiden kautta",
+        "sv": "Grammatik genom meningar"
+      },
+      "description": {
+        "en": "Practical grammar sentences in Nederlands.",
+        "ro": "Propoziții gramaticale practice în {limbă}.",
+        "tr": "Türkçe dilinde pratik dilbilgisi cümleleri.",
+        "fr": "Phrases de grammaire pratiques en {langue}.",
+        "it": "Frasi pratiche di grammatica in {lingua}.",
+        "es": "Oraciones prácticas de gramática en {idioma}.",
+        "de": "Praktische Grammatiksätze in {Sprache}.",
+        "pl": "Praktyczne zdania gramatyczne w języku {język}.",
+        "ar": "الجمل النحوية العملية في {اللغة}.",
+        "nl": "Praktische grammaticale zinnen in {taal}.",
+        "fi": "Käytännön kielioppilauseita kielellä Suomi.",
+        "sv": "Praktiska grammatiska meningar på {språk}."
+      },
+      "targetLanguage": "nl",
+      "supportedExplanationLanguages": [
+        "ro",
+        "en",
+        "tr",
+        "fr",
+        "it",
+        "es",
+        "de",
+        "pl",
+        "ar",
+        "nl",
+        "fi",
+        "sv"
+      ],
+      "level": "B1",
+      "category": "grammar",
+      "tags": [
+        "grammar",
+        "b1",
+        "scenario-based"
+      ],
+      "cardIds": [
+        "nl_grammar_b1_0001",
+        "nl_grammar_b1_0002",
+        "nl_grammar_b1_0003",
+        "nl_grammar_b1_0004",
+        "nl_grammar_b1_0005",
+        "nl_grammar_b1_0006"
+      ],
+      "totalCards": 6,
+      "version": 1
+    }
+  ]
+}
