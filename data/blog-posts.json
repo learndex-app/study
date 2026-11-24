@@ -1,1 +1,1183 @@
-[]
+[
+  {
+    "key": "sentence-diagrams",
+    "categories": [
+      "learning"
+    ],
+    "tags": [
+      "grammar",
+      "sentences"
+    ],
+    "translations": {
+      "ar": {
+        "lang": "ar",
+        "title": "قراءة مخطط الجملة",
+        "description": "الخطوط والأقواس ليست زخرفة. أنها تظهر الكلمات التي تنتمي معا ولماذا.",
+        "slug": "قراءة-مخطط-الجملة",
+        "date": "2026-12-01T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>يقوم مخطط الجملة بتحويل سطر من النص إلى خريطة صغيرة. الكلمات التي تنتمي معًا تقع على نفس الفرع، وتظهر الأقواس الكلمة التي تعتمد عليها.</p>\n<h2 id=\"كيفية-قراءتها\">كيفية قراءتها</h2>\n<p>افتح بطاقة نحوية مثل \"Vreau să învăti româneşte cât mai repede\". الفعل الرئيسي يثبت الرسم التخطيطي. تتدلى منه جملة să învăş، وتعلق `cât mai repede' بفعل التعلم. اتبع الخطوط بإصبعك ويمكنك رؤية شكل الجملة.</p>\n<h2 id=\"حيث-يساعد\">حيث يساعد</h2>\n<p>تكون الرسوم البيانية مفيدة للغاية عندما يبدو ترتيب الكلمات عشوائيًا. في الألمانية والهولندية، يتغير موضع الفعل مع نوع الجملة. إن رؤية التبعية تجعل الاحتفاظ بالقاعدة أسهل من الاحتفاظ بجدول الاستثناءات.</p>\n<p>يمكنك إيقاف تشغيل المخطط في الإعدادات إذا كنت تفضل الجملة الملونة وحدها.</p>",
+        "toc": [
+          {
+            "id": "كيفية-قراءتها",
+            "title": "كيفية قراءتها"
+          },
+          {
+            "id": "حيث-يساعد",
+            "title": "حيث يساعد"
+          }
+        ],
+        "image": "/img/blog/2026/12/قراءة-مخطط-الجملة.webp"
+      },
+      "de": {
+        "lang": "de",
+        "title": "Ein Satzdiagramm lesen",
+        "description": "Linien und Bögen sind keine Dekoration. Sie zeigen, welche Wörter zusammengehören und warum.",
+        "slug": "ein-satzdiagramm-lesen",
+        "date": "2026-12-01T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Das Satzdiagramm verwandelt eine Textzeile in eine kleine Karte. Zusammengehörige Wörter sitzen auf demselben Zweig und die Bögen zeigen, welches Wort von welchem ​​abhängt.</p>\n<h2 id=\"wie-man-es-liest\">Wie man es liest</h2>\n<p>Öffnen Sie eine Grammatikkarte wie „Vreau să învăț românește cât mai repede“. Das Hauptverb verankert das Diagramm. Daran hängt der Satz „să învăț“ und an das Lernverb „cât mai repede“. Folgen Sie den Zeilen mit Ihrem Finger und Sie können die Form des Satzes erkennen.</p>\n<h2 id=\"wo-es-hilft\">Wo es hilft</h2>\n<p>Diagramme sind am nützlichsten, wenn die Wortreihenfolge willkürlich erscheint. Im Deutschen und Niederländischen ändert sich die Verbposition mit der Satzart. Durch das Erkennen der Abhängigkeit ist die Regel einfacher zu handhaben als durch eine Tabelle mit Ausnahmen.</p>\n<p>Sie können das Diagramm in den Einstellungen ausschalten, wenn Sie nur den farbigen Satz bevorzugen.</p>",
+        "toc": [
+          {
+            "id": "wie-man-es-liest",
+            "title": "Wie man es liest"
+          },
+          {
+            "id": "wo-es-hilft",
+            "title": "Wo es hilft"
+          }
+        ],
+        "image": "/img/blog/2026/12/ein-satzdiagramm-lesen.webp"
+      },
+      "en": {
+        "lang": "en",
+        "title": "Reading a sentence diagram",
+        "description": "Lines and arcs are not decoration. They show which words belong together and why.",
+        "slug": "reading-a-sentence-diagram",
+        "date": "2026-12-01T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>The sentence diagram turns a line of text into a small map. Words that belong together sit on the same branch, and the arcs show which word depends on which.</p>\n<h2 id=\"how-to-read-it\">How to read it</h2>\n<p>Open a grammar card such as <code>Vreau să învăț românește cât mai repede.</code> The main verb anchors the diagram. The <code>să învăț</code> clause hangs from it, and <code>cât mai repede</code> attaches to the learning verb. Follow the lines with your finger and you can see the shape of the sentence.</p>\n<h2 id=\"where-it-helps\">Where it helps</h2>\n<p>Diagrams are most useful when word order feels arbitrary. In German and Dutch, the verb position changes with the clause type. Seeing the dependency makes the rule easier to hold than a table of exceptions.</p>\n<p>You can toggle the diagram off in Settings if you prefer the colored sentence alone.</p>",
+        "toc": [
+          {
+            "id": "how-to-read-it",
+            "title": "How to read it"
+          },
+          {
+            "id": "where-it-helps",
+            "title": "Where it helps"
+          }
+        ],
+        "image": "/img/blog/2026/12/reading-a-sentence-diagram.webp"
+      },
+      "es": {
+        "lang": "es",
+        "title": "Leer un diagrama de oraciones",
+        "description": "Las líneas y los arcos no son decoración. Muestran qué palabras van juntas y por qué.",
+        "slug": "leer-un-diagrama-de-oraciones",
+        "date": "2026-12-01T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>El diagrama de oraciones convierte una línea de texto en un pequeño mapa. Las palabras que van juntas se encuentran en la misma rama y los arcos muestran qué palabra depende de cuál.</p>\n<p>MARCA DE ENCABEZAMIENTO Cómo leerlo</p>\n<p>Abra una tarjeta gramatical como \"Vreau să învăț românește cât mai repede\". El verbo principal ancla el diagrama. De ella cuelga la cláusula <code>să învăț</code> y <code>cât mai repede</code> se adjunta al verbo de aprendizaje. Sigue las líneas con el dedo y podrás ver la forma de la frase.</p>\n<h2 id=\"donde-ayuda\">Donde ayuda</h2>\n<p>Los diagramas son más útiles cuando el orden de las palabras parece arbitrario. En alemán y holandés, la posición del verbo cambia según el tipo de cláusula. Ver la dependencia hace que la regla sea más fácil de mantener que una tabla de excepciones.</p>\n<p>Puedes desactivar el diagrama en Configuración si prefieres la oración coloreada sola.</p>",
+        "toc": [
+          {
+            "id": "donde-ayuda",
+            "title": "Donde ayuda"
+          }
+        ],
+        "image": "/img/blog/2026/12/leer-un-diagrama-de-oraciones.webp"
+      },
+      "fi": {
+        "lang": "fi",
+        "title": "Lausekaavion lukeminen",
+        "description": "Viivat ja kaaret eivät ole koristeita. Ne osoittavat, mitkä sanat kuuluvat yhteen ja miksi.",
+        "slug": "lausekaavion-lukeminen",
+        "date": "2026-12-01T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Lausekaavio muuttaa tekstirivin pieneksi kartaksi. Yhteen kuuluvat sanat istuvat samalla haaralla, ja kaaret osoittavat, mikä sana riippuu mistäkin.</p>\n<h2 id=\"kuinka-lukea-se\">Kuinka lukea se</h2>\n<p>Avaa kielioppikortti, kuten \"Vreau să învăț românește cât mai repede\". Pääverbi ankkuroi kaavion. <code>să învăț</code> -lause roikkuu siitä, ja <code>cât mai repede</code> liittyy oppivaan verbiin. Seuraa rivejä sormella ja näet lauseen muodon.</p>\n<h2 id=\"missä-se-auttaa\">Missä se auttaa</h2>\n<p>Kaaviot ovat hyödyllisimpiä, kun sanajärjestys tuntuu mielivaltaiselta. Saksassa ja hollannissa verbin asema muuttuu lausetyypin mukaan. Riippuvuuden näkeminen tekee säännöstä helpompi pitää kiinni kuin poikkeustaulukon.</p>\n<p>Voit kytkeä kaavion pois päältä asetuksista, jos haluat pelkän värillisen lauseen.</p>",
+        "toc": [
+          {
+            "id": "kuinka-lukea-se",
+            "title": "Kuinka lukea se"
+          },
+          {
+            "id": "missä-se-auttaa",
+            "title": "Missä se auttaa"
+          }
+        ],
+        "image": "/img/blog/2026/12/lausekaavion-lukeminen.webp"
+      },
+      "fr": {
+        "lang": "fr",
+        "title": "Lire un diagramme de phrase",
+        "description": "Les lignes et les arcs ne sont pas une décoration. Ils montrent quels mots vont ensemble et pourquoi.",
+        "slug": "lire-un-diagramme-de-phrase",
+        "date": "2026-12-01T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Le diagramme de phrases transforme une ligne de texte en une petite carte. Les mots qui vont ensemble reposent sur la même branche et les arcs montrent quel mot dépend de quoi.</p>\n<p>TITRE Comment le lire</p>\n<p>Ouvrez une fiche de grammaire telle que « Vreau să învăț românește cât mai repede ». Le verbe principal ancre le diagramme. La clause <code>să învăț</code> y est suspendue, et <code>cât mai repede</code> s'attache au verbe d'apprentissage. Suivez les lignes avec votre doigt et vous pourrez voir la forme de la phrase.</p>\n<h2 id=\"là-où-ça-aide\">Là où ça aide</h2>\n<p>Les diagrammes sont particulièrement utiles lorsque l’ordre des mots semble arbitraire. En allemand et en néerlandais, la position du verbe change avec le type de proposition. Voir la dépendance rend la règle plus facile à respecter qu'un tableau d'exceptions.</p>\n<p>Vous pouvez désactiver le diagramme dans Paramètres si vous préférez la phrase colorée seule.</p>",
+        "toc": [
+          {
+            "id": "là-où-ça-aide",
+            "title": "Là où ça aide"
+          }
+        ],
+        "image": "/img/blog/2026/12/lire-un-diagramme-de-phrase.webp"
+      },
+      "it": {
+        "lang": "it",
+        "title": "Leggere un diagramma di frasi",
+        "description": "Linee e archi non sono decorazioni. Mostrano quali parole appartengono insieme e perché.",
+        "slug": "leggere-un-diagramma-di-frasi",
+        "date": "2026-12-01T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Il diagramma della frase trasforma una riga di testo in una piccola mappa. Le parole che appartengono insieme siedono sullo stesso ramo e gli archi mostrano quale parola dipende da quale.</p>\n<p>INTESTAZIONE Come leggerla</p>\n<p>Apri una scheda grammaticale come \"Vreau să învăț românește cât mai repede\". Il verbo principale fissa il diagramma. Da esso pende la proposizione <code>să învăț</code> e <code>cât mai repede</code> si attacca al verbo di apprendimento. Segui le linee con il dito e potrai vedere la forma della frase.</p>\n<h2 id=\"dove-aiuta\">Dove aiuta</h2>\n<p>I diagrammi sono particolarmente utili quando l'ordine delle parole sembra arbitrario. In tedesco e olandese la posizione del verbo cambia a seconda del tipo di proposizione. Vedere la dipendenza rende la regola più facile da mantenere rispetto a una tabella di eccezioni.</p>\n<p>Puoi disattivare il diagramma in Impostazioni se preferisci solo la frase colorata.</p>",
+        "toc": [
+          {
+            "id": "dove-aiuta",
+            "title": "Dove aiuta"
+          }
+        ],
+        "image": "/img/blog/2026/12/leggere-un-diagramma-di-frasi.webp"
+      },
+      "nl": {
+        "lang": "nl",
+        "title": "Een zinsdiagram lezen",
+        "description": "Lijnen en bogen zijn geen decoratie. Ze laten zien welke woorden bij elkaar horen en waarom.",
+        "slug": "een-zinsdiagram-lezen",
+        "date": "2026-12-01T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Het zinsdiagram verandert een tekstregel in een kleine kaart. Woorden die bij elkaar horen, zitten op dezelfde tak, en de bogen laten zien welk woord van welk woord afhangt.</p>\n<p>KOPTEKEN Hoe moet u het lezen?</p>\n<p>Open een grammaticakaart zoals 'Vreau să învăț românește cât mai repede.' Het hoofdwerkwoord verankert het diagram. De clausule 'să învăț' hangt eraan vast, en 'cât mai repede' is aan het leerwerkwoord gekoppeld. Volg de lijnen met je vinger en je ziet de vorm van de zin.</p>\n<h2 id=\"waar-het-helpt\">Waar het helpt</h2>\n<p>Diagrammen zijn het nuttigst als de woordvolgorde willekeurig lijkt. In het Duits en Nederlands verandert de positie van het werkwoord met het zinstype. Als je de afhankelijkheid ziet, is de regel gemakkelijker vol te houden dan een tabel met uitzonderingen.</p>\n<p>U kunt het diagram uitschakelen in Instellingen als u de voorkeur geeft aan alleen de gekleurde zin.</p>",
+        "toc": [
+          {
+            "id": "waar-het-helpt",
+            "title": "Waar het helpt"
+          }
+        ],
+        "image": "/img/blog/2026/12/een-zinsdiagram-lezen.webp"
+      },
+      "pl": {
+        "lang": "pl",
+        "title": "Czytanie diagramu zdań",
+        "description": "Linie i łuki nie są ozdobą. Pokazują, które słowa pasują do siebie i dlaczego.",
+        "slug": "czytanie-diagramu-zdań",
+        "date": "2026-12-01T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Diagram zdań zamienia wiersz tekstu w małą mapę. Słowa, które do siebie pasują, znajdują się na tej samej gałęzi, a łuki pokazują, które słowo zależy od którego.</p>\n<p>NAGŁÓWEK Jak to czytać</p>\n<p>Otwórz kartę gramatyczną, np. „Vreau să învăț românește cât mai repede”. Główny czasownik zakotwicza diagram. Zdanie „să învăț” zwisa z niego, a „cât mai repede” dołącza się do czasownika uczącego się. Podążaj palcem po liniach, a zobaczysz kształt zdania.</p>\n<h2 id=\"tam-gdzie-to-pomaga\">Tam, gdzie to pomaga</h2>\n<p>Diagramy są najbardziej przydatne, gdy kolejność słów wydaje się dowolna. W języku niemieckim i niderlandzkim pozycja czasownika zmienia się wraz z rodzajem zdania. Widzenie zależności sprawia, że ​​reguła jest łatwiejsza do utrzymania niż tabela wyjątków.</p>\n<p>Możesz wyłączyć diagram w Ustawieniach, jeśli wolisz samo kolorowe zdanie.</p>",
+        "toc": [
+          {
+            "id": "tam-gdzie-to-pomaga",
+            "title": "Tam, gdzie to pomaga"
+          }
+        ],
+        "image": "/img/blog/2026/12/czytanie-diagramu-zdań.webp"
+      },
+      "ro": {
+        "lang": "ro",
+        "title": "Citirea unei diagrame de propoziție",
+        "description": "Liniile și arcurile nu sunt decorațiuni. Ele arată care cuvinte sunt împreună și de ce.",
+        "slug": "citirea-unei-diagrame-de-propoziție",
+        "date": "2026-12-01T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Diagrama propoziției transformă o linie de text într-o mică hartă. Cuvintele care aparțin împreună stau pe aceeași ramură, iar arcele arată ce cuvânt depinde de care.</p>\n<h2 id=\"cum-se-citește\">Cum se citește</h2>\n<p>Deschideți o carte de gramatică precum <code>Vreau să învăț românește cât mai repede.</code> Verbul principal ancorează diagrama. De ea atârnă clauza <code>să învăț</code>, iar <code>cât mai repede</code> se atașează verbului de învățare. Urmați liniile cu degetul și puteți vedea forma propoziției.</p>\n<h2 id=\"unde-ajută\">Unde ajută</h2>\n<p>Diagramele sunt cele mai utile atunci când ordinea cuvintelor pare arbitrară. În germană și olandeză, poziția verbului se schimbă odată cu tipul de clauză. Vederea dependenței face regula mai ușor de ținut decât un tabel de excepții.</p>\n<p>Puteți dezactiva diagrama din Setări dacă preferați doar propoziția colorată.</p>",
+        "toc": [
+          {
+            "id": "cum-se-citește",
+            "title": "Cum se citește"
+          },
+          {
+            "id": "unde-ajută",
+            "title": "Unde ajută"
+          }
+        ],
+        "image": "/img/blog/2026/12/citirea-unei-diagrame-de-propoziție.webp"
+      },
+      "sv": {
+        "lang": "sv",
+        "title": "Läser ett meningsdiagram",
+        "description": "Linjer och bågar är inte dekoration. De visar vilka ord som hör ihop och varför.",
+        "slug": "läser-ett-meningsdiagram",
+        "date": "2026-12-01T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Meningsdiagrammet förvandlar en textrad till en liten karta. Ord som hör ihop sitter på samma gren, och bågarna visar vilket ord som beror på vilket.</p>\n<p>RUBRIK Så här läser du det</p>\n<p>Öppna ett grammatikkort som <code>Vreau să învăț românește cât mai repede.</code> Huvudverbet förankrar diagrammet. <code>să învăț</code>-satsen hänger från den, och <code>cât mai repede</code> fäster vid inlärningsverbet. Följ linjerna med fingret och du kan se formen på meningen.</p>\n<h2 id=\"där-det-hjälper\">Där det hjälper</h2>\n<p>Diagram är mest användbara när ordföljden känns godtycklig. På tyska och nederländska ändras verbets position med satstypen. Att se beroendet gör regeln lättare att hålla än en tabell med undantag.</p>\n<p>Du kan stänga av diagrammet i Inställningar om du föredrar enbart den färgade meningen.</p>",
+        "toc": [
+          {
+            "id": "där-det-hjälper",
+            "title": "Där det hjälper"
+          }
+        ],
+        "image": "/img/blog/2026/12/läser-ett-meningsdiagram.webp"
+      },
+      "tr": {
+        "lang": "tr",
+        "title": "Cümle şemasını okumak",
+        "description": "Çizgiler süs değil; hangi kelimelerin birlikte çalıştığını ve nedenini gösterir.",
+        "slug": "cümle-şemasını-okumak",
+        "date": "2026-12-01T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Cümle diyagramı bir metin satırını küçük bir haritaya dönüştürür. Birbirine ait kelimeler aynı dalda yer alır ve yaylar hangi kelimenin hangisine bağlı olduğunu gösterir.</p>\n<h2 id=\"nasıl-okunmalı\">Nasıl okunmalı?</h2>\n<p>'Vreau să învăț românește cât mai repede' gibi bir dilbilgisi kartı açın. Ana fiil diyagramı sabitler. İçinde 'să învăț' tümcesi asılıdır ve 'cât mai repede' öğrenme fiiline eklenir. Parmağınızla çizgileri takip ettiğinizde cümlenin şeklini görebilirsiniz.</p>\n<h2 id=\"nerede-yardımcı-olur\">Nerede yardımcı olur?</h2>\n<p>Diyagramlar en çok sözcük sırasının keyfi olduğu durumlarda kullanışlıdır. Almanca ve Hollandaca'da fiil konumu cümle türüne göre değişir. Bağımlılığı görmek, kuralın tutulmasını bir istisna tablosundan daha kolay hale getirir.</p>\n<p>Yalnızca renkli cümleyi tercih ediyorsanız, Ayarlar'dan diyagramı kapatabilirsiniz.</p>",
+        "toc": [
+          {
+            "id": "nasıl-okunmalı",
+            "title": "Nasıl okunmalı?"
+          },
+          {
+            "id": "nerede-yardımcı-olur",
+            "title": "Nerede yardımcı olur?"
+          }
+        ],
+        "image": "/img/blog/2026/12/cümle-şemasını-okumak.webp"
+      }
+    }
+  },
+  {
+    "key": "inside-a-word",
+    "categories": [
+      "learning"
+    ],
+    "tags": [
+      "grammar",
+      "sentences"
+    ],
+    "translations": {
+      "ar": {
+        "lang": "ar",
+        "title": "ما يخبرك به انهيار الكلمات",
+        "description": "ليما، جزء من الكلام، والصرف والدور: التفاصيل الأربعة المخفية وراء كل كلمة مميزة.",
+        "slug": "ما-يخبرك-به-انهيار-الكلمات",
+        "date": "2026-11-30T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>تحتوي كل كلمة مميزة في LearnDex على أربع معلومات خلفها. افتح تفاصيل الرمز لرؤية الكلمة وجزء الكلام والدور النحوي والصرف.</p>\n<h2 id=\"مثال-ملموس\">مثال ملموس</h2>\n<p>اضغط على \"gătesc\" في \"Nu am avut timp să gătesc\". الكلمة هي \"găti\"، وهو الفعل \"لطهي الطعام\". جزء الكلام هو فعل، ودور الجملة هو مسند، ويخبرك سطر الصرف أن هذا هو صيغة المضارع بضمير المتكلم. وهذا يكفي لفهم سبب اتباع <code>să gătesc</code> لعلامة الشرط.</p>\n<h2 id=\"لماذا-يهم-ليما\">لماذا يهم ليما</h2>\n<p>تسرد القواميس الكلمات حسب lemma. إذا كنت تعرف النموذج الذي قابلته في جملة واحدة فقط، فسوف تفوته في جملة أخرى. تمنحك لوحة التفاصيل الكلمة الرئيسية للقاموس حتى تتمكن من البحث عنها في مكان آخر.</p>\n<p>على سطح المكتب، يتم فتح التفاصيل كنافذة منبثقة. على الهواتف يتم فتحه كورقة سفلية. نفس المحتوى وشكل مختلف</p>",
+        "toc": [
+          {
+            "id": "مثال-ملموس",
+            "title": "مثال ملموس"
+          },
+          {
+            "id": "لماذا-يهم-ليما",
+            "title": "لماذا يهم ليما"
+          }
+        ],
+        "image": "/img/blog/2026/11/ما-يخبرك-به-انهيار-الكلمات.webp"
+      },
+      "de": {
+        "lang": "de",
+        "title": "Was Ihnen eine Wortaufschlüsselung verrät",
+        "description": "Lemma, Wortart, Morphologie und Rolle: die vier Details, die sich hinter jedem hervorgehobenen Wort verbergen.",
+        "slug": "was-ihnen-eine-wortaufschlüsselung-verrät",
+        "date": "2026-11-30T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Hinter jedem hervorgehobenen Wort in LearnDex stehen vier Informationen. Öffnen Sie das Token-Detail, um das Lemma, die Wortart, die grammatikalische Rolle und die Morphologie anzuzeigen.</p>\n<h2 id=\"ein-konkretes-beispiel\">Ein konkretes Beispiel</h2>\n<p>Tippen Sie auf „gătesc“ in „Nu am avut timp să gătesc“. Das Lemma ist „găti“, das Verb „kochen“. Der Wortteil ist ein Verb, die Satzrolle ist ein Prädikat und die Morphologielinie verrät Ihnen, dass es sich um eine Präsensform in der ersten Person handelt. Das reicht aus, um zu verstehen, warum „să gătesc“ dem Konjunktivmarker folgt.</p>\n<h2 id=\"warum-das-lemma-wichtig-ist\">Warum das Lemma wichtig ist</h2>\n<p>Wörterbücher listen Wörter nach Lemma auf. Wenn Sie die Form, die Sie kennen, nur in einem Satz kennen, werden Sie sie in einem anderen vermissen. Im Detailbereich finden Sie das Wörterbuch-Stichwort, sodass Sie es an anderer Stelle nachschlagen können.</p>\n<p>Auf dem Desktop wird das Detail als Popover geöffnet. Auf Telefonen wird es als unteres Blatt geöffnet. Gleicher Inhalt, andere Form.</p>",
+        "toc": [
+          {
+            "id": "ein-konkretes-beispiel",
+            "title": "Ein konkretes Beispiel"
+          },
+          {
+            "id": "warum-das-lemma-wichtig-ist",
+            "title": "Warum das Lemma wichtig ist"
+          }
+        ],
+        "image": "/img/blog/2026/11/was-ihnen-eine-wortaufschlüsselung-verrät.webp"
+      },
+      "en": {
+        "lang": "en",
+        "title": "What a word breakdown tells you",
+        "description": "Lemma, part of speech, morphology and role: the four details hidden behind every highlighted word.",
+        "slug": "what-a-word-breakdown-tells-you",
+        "date": "2026-11-30T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Every highlighted word in LearnDex has four pieces of information behind it. Open the token detail to see the lemma, the part of speech, the grammatical role and the morphology.</p>\n<h2 id=\"a-concrete-example\">A concrete example</h2>\n<p>Tap <code>gătesc</code> in <code>Nu am avut timp să gătesc.</code> The lemma is <code>găti</code>, the verb \"to cook.\" The part of speech is a verb, the sentence role is a predicate, and the morphology line tells you this is a first person present form. That is enough to understand why <code>să gătesc</code> follows the subjunctive marker.</p>\n<h2 id=\"why-the-lemma-matters\">Why the lemma matters</h2>\n<p>Dictionaries list words by lemma. If you only know the form you met in one sentence, you will miss it in another. The detail panel gives you the dictionary headword so you can look it up elsewhere.</p>\n<p>On desktop the detail opens as a popover. On phones it opens as a bottom sheet. Same content, different shape.</p>",
+        "toc": [
+          {
+            "id": "a-concrete-example",
+            "title": "A concrete example"
+          },
+          {
+            "id": "why-the-lemma-matters",
+            "title": "Why the lemma matters"
+          }
+        ],
+        "image": "/img/blog/2026/11/what-a-word-breakdown-tells-you.webp"
+      },
+      "es": {
+        "lang": "es",
+        "title": "Lo que te dice un desglose de palabras",
+        "description": "Lema, parte retórica, morfología y rol: los cuatro detalles que se esconden detrás de cada palabra resaltada.",
+        "slug": "lo-que-te-dice-un-desglose-de-palabras",
+        "date": "2026-11-30T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Cada palabra resaltada en LearnDex tiene cuatro datos detrás. Abra el detalle del token para ver el lema, la parte del discurso, la función gramatical y la morfología.</p>\n<h2 id=\"un-ejemplo-concreto\">Un ejemplo concreto</h2>\n<p>Pulsa <code>gătesc</code> en <code>Nu am avut timp să gătesc</code>. El lema es <code>găti</code>, el verbo \"cocinar\". La parte del discurso es un verbo, el rol de la oración es un predicado y la línea de morfología le indica que se trata de una forma presente en primera persona. Esto es suficiente para entender por qué <code>să gătesc</code> sigue al marcador de subjuntivo.</p>\n<p>TÍTULO Por qué es importante el lema</p>\n<p>Los diccionarios enumeran palabras por lema. Si solo conoces la forma que encontraste en una oración, la perderás en otra. El panel de detalles le proporciona el encabezado del diccionario para que pueda buscarlo en otro lugar.</p>\n<p>En el escritorio, el detalle se abre como una ventana emergente. En los teléfonos se abre como una hoja inferior. Mismo contenido, diferente forma.</p>",
+        "toc": [
+          {
+            "id": "un-ejemplo-concreto",
+            "title": "Un ejemplo concreto"
+          }
+        ],
+        "image": "/img/blog/2026/11/lo-que-te-dice-un-desglose-de-palabras.webp"
+      },
+      "fi": {
+        "lang": "fi",
+        "title": "Mitä sanaerottelu kertoo",
+        "description": "Lemma, osa puhetta, morfologia ja rooli: neljä yksityiskohtaa piilossa jokaisen korostetun sanan takana.",
+        "slug": "mitä-sanaerottelu-kertoo",
+        "date": "2026-11-30T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Jokaisen LearnDexin korostetun sanan takana on neljä tietoa. Avaa tunnuksen yksityiskohta nähdäksesi lemman, puheosan, kieliopin roolin ja morfologian.</p>\n<p>OTSIKKO Konkreettinen esimerkki</p>\n<p>Napauta \"gătesc\" kohdassa \"Nu am avut timp să gătesc\". Lemma on \"găti\", verbi \"keittää\". Puheenosa on verbi, lauserooli on predikaatti ja morfologiarivi kertoo, että tämä on ensimmäisen persoonan läsnä oleva muoto. Tämä riittää ymmärtämään, miksi <code>să gătesc</code> seuraa subjunktiivimerkkiä.</p>\n<p>OTSIKKO Miksi lemmalla on väliä</p>\n<p>Sanakirjat listaavat sanat lemman mukaan. Jos tiedät vain yhdessä lauseessa tapaamasi muodon, huomaat sen toisessa lauseessa. Tietopaneeli tarjoaa sanakirjan otsikon, jotta voit etsiä sen muualta.</p>\n<p>Työpöydällä yksityiskohta avautuu ponnahdusikkunana. Puhelimessa se avautuu pohjalevynä. Sama sisältö, eri muoto.</p>",
+        "toc": [],
+        "image": "/img/blog/2026/11/mitä-sanaerottelu-kertoo.webp"
+      },
+      "fr": {
+        "lang": "fr",
+        "title": "Ce qu'une répartition de mots vous dit",
+        "description": "Lemme, partie du discours, morphologie et rôle : les quatre détails cachés derrière chaque mot surligné.",
+        "slug": "ce-quune-répartition-de-mots-vous-dit",
+        "date": "2026-11-30T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Chaque mot mis en surbrillance dans LearnDex contient quatre éléments d'information. Ouvrez le détail du jeton pour voir le lemme, la partie du discours, le rôle grammatical et la morphologie.</p>\n<h2 id=\"un-exemple-concret\">Un exemple concret</h2>\n<p>Appuyez sur « gătesc » dans « Nu am avut timp să gătesc ». Le lemme est « găti », le verbe « cuisiner ». La partie du discours est un verbe, le rôle de la phrase est un prédicat et la ligne morphologique vous indique qu'il s'agit d'une forme présente à la première personne. Cela suffit pour comprendre pourquoi <code>să gătesc</code> suit le marqueur du subjonctif.</p>\n<h2 id=\"pourquoi-le-lemme-est-important\">Pourquoi le lemme est important</h2>\n<p>Les dictionnaires répertorient les mots par lemme. Si vous ne connaissez la forme que vous avez rencontrée que dans une phrase, vous la manquerez dans une autre. Le panneau de détails vous donne le mot-clé du dictionnaire afin que vous puissiez le rechercher ailleurs.</p>\n<p>Sur le bureau, le détail s'ouvre sous forme de popover. Sur les téléphones, il s'ouvre comme une feuille inférieure. Même contenu, forme différente.</p>",
+        "toc": [
+          {
+            "id": "un-exemple-concret",
+            "title": "Un exemple concret"
+          },
+          {
+            "id": "pourquoi-le-lemme-est-important",
+            "title": "Pourquoi le lemme est important"
+          }
+        ],
+        "image": "/img/blog/2026/11/ce-quune-répartition-de-mots-vous-dit.webp"
+      },
+      "it": {
+        "lang": "it",
+        "title": "Cosa ti dice una ripartizione delle parole",
+        "description": "Lemma, parte del discorso, morfologia e ruolo: i quattro dettagli nascosti dietro ogni parola evidenziata.",
+        "slug": "cosa-ti-dice-una-ripartizione-delle-parole",
+        "date": "2026-11-30T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Ogni parola evidenziata in LearnDex ha dietro di sé quattro informazioni. Apri il dettaglio del token per vedere il lemma, la parte del discorso, il ruolo grammaticale e la morfologia.</p>\n<p>INTESTAZIONE Un esempio concreto</p>\n<p>Tocca \"gătesc\" in \"Nu am avut timp să gătesc\". Il lemma è \"găti\", il verbo \"cucinare\". La parte del discorso è un verbo, il ruolo della frase è un predicato e la linea morfologica ti dice che questa è una forma presente della prima persona. Questo è sufficiente per capire perché <code>să gătesc</code> segue il congiuntivo.</p>\n<h2 id=\"perché-il-lemma-è-importante\">Perché il lemma è importante</h2>\n<p>I dizionari elencano le parole per lemma. Se conosci la forma che hai incontrato solo in una frase, la perderai in un'altra. Il pannello dei dettagli ti fornisce il lemma del dizionario in modo da poterlo cercare altrove.</p>\n<p>Sul desktop il dettaglio si apre come popover. Sui telefoni si apre come un foglio inferiore. Stesso contenuto, forma diversa.</p>",
+        "toc": [
+          {
+            "id": "perché-il-lemma-è-importante",
+            "title": "Perché il lemma è importante"
+          }
+        ],
+        "image": "/img/blog/2026/11/cosa-ti-dice-una-ripartizione-delle-parole.webp"
+      },
+      "nl": {
+        "lang": "nl",
+        "title": "Wat een woordanalyse je vertelt",
+        "description": "Lemma, woordsoort, morfologie en rol: de vier details die verborgen zijn achter elk gemarkeerd woord.",
+        "slug": "wat-een-woordanalyse-je-vertelt",
+        "date": "2026-11-30T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Achter elk gemarkeerd woord in LearnDex staan ​​vier stukjes informatie. Open het tokendetail om het lemma, de woordsoort, de grammaticale rol en de morfologie te bekijken.</p>\n<h2 id=\"een-concreet-voorbeeld\">Een concreet voorbeeld</h2>\n<p>Tik op <code>gătesc</code> in <code>Nu am avut timp să gătesc.</code> Het lemma is <code>găti</code>, het werkwoord 'koken'. De woordsoort is een werkwoord, de zinsrol is een predikaat en de morfologielijn vertelt je dat dit een tegenwoordige vorm in de eerste persoon is. Dat is genoeg om te begrijpen waarom <code>să gătesc</code> de aanvoegende wijs volgt.</p>\n<h2 id=\"waarom-het-lemma-ertoe-doet\">Waarom het lemma ertoe doet</h2>\n<p>Woordenboeken vermelden woorden op lemma. Als je de vorm die je in één zin tegenkomt alleen kent, mis je deze in een andere zin. Het detailpaneel geeft u het trefwoord van het woordenboek, zodat u het elders kunt opzoeken.</p>\n<p>Op het bureaublad worden de details geopend als popover. Op telefoons wordt het geopend als een onderblad. Zelfde inhoud, andere vorm.</p>",
+        "toc": [
+          {
+            "id": "een-concreet-voorbeeld",
+            "title": "Een concreet voorbeeld"
+          },
+          {
+            "id": "waarom-het-lemma-ertoe-doet",
+            "title": "Waarom het lemma ertoe doet"
+          }
+        ],
+        "image": "/img/blog/2026/11/wat-een-woordanalyse-je-vertelt.webp"
+      },
+      "pl": {
+        "lang": "pl",
+        "title": "Co mówi podział słów",
+        "description": "Lemat, część mowy, morfologia i rola: cztery szczegóły kryjące się za każdym wyróżnionym słowem.",
+        "slug": "co-mówi-podział-słów",
+        "date": "2026-11-30T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Za każdym podświetlonym słowem w LearnDex kryją się cztery informacje. Otwórz szczegół tokena, aby zobaczyć lemat, część mowy, rolę gramatyczną i morfologię.</p>\n<h2 id=\"konkretny-przykład\">Konkretny przykład</h2>\n<p>Kliknij „gătesc” w „Nu am avut timp să gătesc”. Lemat to „găti”, czasownik „gotować”. Częścią mowy jest czasownik, rola w zdaniu to orzeczenie, a linia morfologiczna mówi, że jest to forma teraźniejsza w pierwszej osobie. To wystarczy, aby zrozumieć, dlaczego „să gătesc” następuje po znaczniku łączącym.</p>\n<h2 id=\"dlaczego-lemat-ma-znaczenie\">Dlaczego lemat ma znaczenie</h2>\n<p>Słowniki wymieniają słowa według lematów. Jeśli znasz tylko formę, którą spotkałeś w jednym zdaniu, przegapisz ją w innym. Panel szczegółów wyświetla hasło słownikowe, dzięki czemu możesz je sprawdzić gdzie indziej.</p>\n<p>Na komputerze szczegół otwiera się jako wyskakujące okienko. Na telefonach otwiera się jako dolny arkusz. Ta sama treść, inny kształt.</p>",
+        "toc": [
+          {
+            "id": "konkretny-przykład",
+            "title": "Konkretny przykład"
+          },
+          {
+            "id": "dlaczego-lemat-ma-znaczenie",
+            "title": "Dlaczego lemat ma znaczenie"
+          }
+        ],
+        "image": "/img/blog/2026/11/co-mówi-podział-słów.webp"
+      },
+      "ro": {
+        "lang": "ro",
+        "title": "Ce vă spune o defalcare a cuvintelor",
+        "description": "Lema, parte de vorbire, morfologie și rol: cele patru detalii ascunse în spatele fiecărui cuvânt evidențiat.",
+        "slug": "ce-vă-spune-o-defalcare-a-cuvintelor",
+        "date": "2026-11-30T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Fiecare cuvânt evidențiat în LearnDex are în spate patru informații. Deschideți detaliul simbolului pentru a vedea lema, partea de vorbire, rolul gramatical și morfologia.</p>\n<h2 id=\"un-exemplu-concret\">Un exemplu concret</h2>\n<p>Tap <code>gătesc</code> în <code>Nu am avut timp să gătesc.</code> Lema este <code>găti</code>, verbul \"a găti.\" Partea de vorbire este un verb, rolul propoziției este un predicat, iar linia morfologică vă spune că aceasta este o formă prezentă la persoana întâi. Este suficient pentru a înțelege de ce <code>să gătesc</code> urmează marcajul conjunctiv.</p>\n<h2 id=\"de-ce-contează-lema\">De ce contează lema</h2>\n<p>Dicționarele listează cuvinte după lemă. Dacă știi doar forma pe care ai întâlnit-o într-o propoziție, o vei rata în alta. Panoul de detalii vă oferă cuvântul principal al dicționarului, astfel încât să îl puteți căuta în altă parte.</p>\n<p>Pe desktop, detaliul se deschide ca un popover. Pe telefoane se deschide ca o foaie de jos. Același conținut, formă diferită.</p>",
+        "toc": [
+          {
+            "id": "un-exemplu-concret",
+            "title": "Un exemplu concret"
+          },
+          {
+            "id": "de-ce-contează-lema",
+            "title": "De ce contează lema"
+          }
+        ],
+        "image": "/img/blog/2026/11/ce-vă-spune-o-defalcare-a-cuvintelor.webp"
+      },
+      "sv": {
+        "lang": "sv",
+        "title": "Vad en orduppdelning säger dig",
+        "description": "Lemma, ordled, morfologi och roll: de fyra detaljerna gömda bakom varje markerat ord.",
+        "slug": "vad-en-orduppdelning-säger-dig",
+        "date": "2026-11-30T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Varje markerat ord i LearnDex har fyra delar av information bakom sig. Öppna tokendetaljen för att se lemmat, orddelen, den grammatiska rollen och morfologin.</p>\n<p>RUBRIK Ett konkret exempel</p>\n<p>Tryck på <code>gătesc</code> i <code>Nu am avut timp să gătesc.</code> Lemmat är <code>găti</code>, verbet \"att laga mat.\" Orddelen är ett verb, meningsrollen är ett predikat, och morfologiraden talar om för dig att detta är en första persons nuvarande form. Det räcker för att förstå varför <code>să gătesc</code> följer konjunktivmarkören.</p>\n<h2 id=\"varför-lemma-betyder-något\">Varför lemma betyder något</h2>\n<p>Ordböcker listar ord efter lemma. Om du bara känner till formen du träffade i en mening, kommer du att sakna den i en annan. Detaljpanelen ger dig ordbokens huvudord så att du kan slå upp det någon annanstans.</p>\n<p>På skrivbordet öppnas detaljen som en popover. På telefoner öppnas den som ett bottenark. Samma innehåll, annan form.</p>",
+        "toc": [
+          {
+            "id": "varför-lemma-betyder-något",
+            "title": "Varför lemma betyder något"
+          }
+        ],
+        "image": "/img/blog/2026/11/vad-en-orduppdelning-säger-dig.webp"
+      },
+      "tr": {
+        "lang": "tr",
+        "title": "Bir kelimenin içinde ne var",
+        "description": "Kök, sözcük türü, morfoloji ve rol: vurgulu her kelimenin ardındaki dört ayrıntı.",
+        "slug": "bir-kelimenin-içinde-ne-var",
+        "date": "2026-11-30T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>LearnDex'te vurgulanan her kelimenin arkasında dört parça bilgi bulunur. Lemmayı, konuşmanın bir kısmını, gramer rolünü ve morfolojiyi görmek için belirteç ayrıntısını açın.</p>\n<h2 id=\"somut-bir-örnek\">Somut bir örnek</h2>\n<p>'Nu am avut timp să gătesc'te 'gătesc'e dokunun. Lemma 'găti'dir, \"pişirmek\" fiilidir. Konuşmanın bir kısmı bir fiildir, cümle rolü bir yüklemdir ve morfoloji çizgisi size bunun birinci şahıs sunum şekli olduğunu söyler. Bu, 'să gătesc'in neden dilek ekini takip ettiğini anlamak için yeterlidir.</p>\n<h2 id=\"lemma-neden-önemlidir\">Lemma neden önemlidir?</h2>\n<p>Sözlükler kelimeleri lemmaya göre listeler. Yalnızca bir cümlede karşılaştığınız formu biliyorsanız, bir başka cümlede onu kaçıracaksınız. Ayrıntı paneli size sözlük başlığını verir, böylece başka bir yerde arayabilirsiniz.</p>\n<p>Masaüstünde ayrıntı açılır pencere olarak açılır. Telefonlarda alt sayfa olarak açılır. Aynı içerik, farklı şekil.</p>",
+        "toc": [
+          {
+            "id": "somut-bir-örnek",
+            "title": "Somut bir örnek"
+          },
+          {
+            "id": "lemma-neden-önemlidir",
+            "title": "Lemma neden önemlidir?"
+          }
+        ],
+        "image": "/img/blog/2026/11/bir-kelimenin-içinde-ne-var.webp"
+      }
+    }
+  },
+  {
+    "key": "literal-vs-natural",
+    "categories": [
+      "learning"
+    ],
+    "tags": [
+      "grammar",
+      "sentences"
+    ],
+    "translations": {
+      "ar": {
+        "lang": "ar",
+        "title": "الترجمة الحرفية مقابل الترجمة الطبيعية",
+        "description": "اكتشف لماذا يساعدك العرض الحرفي على فهم البنية ولكنه لا يحل محل المعنى الحقيقي أبدًا.",
+        "slug": "الترجمة-الحرفية-مقابل-الترجمة-الطبيعية",
+        "date": "2026-11-29T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>الترجمة الحرفية لها مهمة ضيقة. ويوضح لك كيف تصطف أجزاء الجملة. لا ينبغي أبدًا أن تكون الترجمة الوحيدة التي تقرأها.</p>\n<h2 id=\"سطرين-غرضين\">سطرين، غرضين</h2>\n<p>لنأخذ على سبيل المثال \"Nu am avut timp să gătesc\". تمنحك النسخة كلمة بكلمة عبارة \"لم يكن لدي وقت لطهي الطعام\". النسخة الإنجليزية الطبيعية هي \"لم يكن لدي وقت لطهي الطعام\". يُظهر السطر الأول مكان النفي الروماني. والثاني يخبرك بما يعنيه المتحدث.</p>\n<p>يعرض LearnDex كليهما. الخط الحرفي يقع تحت الجملة الملونة، والترجمة الطبيعية تقع تحت ذلك. اقرأها بهذا الترتيب.</p>\n<h2 id=\"عندما-يضلل-السطر-الحرفي\">عندما يضلل السطر الحرفي</h2>\n<p>التعابير والعبارات الثابتة لا تنجو من الحركة كلمة بكلمة. إذا بدت القراءة الحرفية غريبة، فثق بالخط الطبيعي وارجع إلى التفاصيل المميزة فقط لمعرفة الكلمة التي تسببت في المفاجأة.</p>\n<p>تتيح لك إعدادات الدراسة إخفاء السطر الحرفي بمجرد عدم الحاجة إليه.</p>",
+        "toc": [
+          {
+            "id": "سطرين-غرضين",
+            "title": "سطرين، غرضين"
+          },
+          {
+            "id": "عندما-يضلل-السطر-الحرفي",
+            "title": "عندما يضلل السطر الحرفي"
+          }
+        ],
+        "image": "/img/blog/2026/11/الترجمة-الحرفية-مقابل-الترجمة-الطبيعية.webp"
+      },
+      "de": {
+        "lang": "de",
+        "title": "Wörtliche Übersetzung vs. natürliche Übersetzung",
+        "description": "Erfahren Sie, warum eine Wort-für-Wort-Wiedergabe Ihnen hilft, die Struktur zu verstehen, aber niemals die tatsächliche Bedeutung ersetzt.",
+        "slug": "wörtliche-übersetzung-vs-natürliche-übersetzung",
+        "date": "2026-11-29T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Die wörtliche Übersetzung hat eine enge Aufgabe. Es zeigt Ihnen, wie die Teile eines Satzes aneinandergereiht sind. Es sollte niemals die einzige Übersetzung sein, die Sie lesen.</p>\n<h2 id=\"zwei-zeilen-zwei-zwecke\">Zwei Zeilen, zwei Zwecke</h2>\n<p>Nehmen Sie zum Beispiel „Nu am avut timp să gătesc“. Eine Wort-für-Wort-Version gibt Ihnen „Ich hatte keine Zeit zum Kochen.“ Die natürliche englische Version lautet „Ich hatte keine Zeit zum Kochen.“ Die erste Zeile zeigt, wo die rumänische Verneinung steht. Der zweite sagt Ihnen, was der Sprecher meint.</p>\n<p>LearnDex zeigt beides. Die wörtliche Zeile befindet sich unter dem farbigen Satz und die natürliche Übersetzung befindet sich darunter. Lesen Sie sie in dieser Reihenfolge.</p>\n<h2 id=\"wenn-die-wörtliche-zeile-irreführt\">Wenn die wörtliche Zeile irreführt</h2>\n<p>Redewendungen und feste Phrasen überleben eine Wort-für-Wort-Übertragung nicht. Wenn eine wörtliche Lesart seltsam klingt, vertrauen Sie der natürlichen Linie und gehen Sie auf die symbolischen Details zurück, um herauszufinden, welches Wort die Überraschung verursacht hat.</p>\n<p>Mit den Studieneinstellungen können Sie die Literalzeile ausblenden, sobald Sie sie nicht mehr benötigen.</p>",
+        "toc": [
+          {
+            "id": "zwei-zeilen-zwei-zwecke",
+            "title": "Zwei Zeilen, zwei Zwecke"
+          },
+          {
+            "id": "wenn-die-wörtliche-zeile-irreführt",
+            "title": "Wenn die wörtliche Zeile irreführt"
+          }
+        ],
+        "image": "/img/blog/2026/11/wörtliche-übersetzung-vs-natürliche-übersetzung.webp"
+      },
+      "en": {
+        "lang": "en",
+        "title": "Literal translation vs. natural translation",
+        "description": "See why a word-for-word rendering helps you understand structure but never replaces the real meaning.",
+        "slug": "literal-translation-vs-natural-translation",
+        "date": "2026-11-29T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Literal translation has a narrow job. It shows you how the pieces of a sentence line up. It should never be the only translation you read.</p>\n<h2 id=\"two-lines-two-purposes\">Two lines, two purposes</h2>\n<p>Take <code>Nu am avut timp să gătesc.</code> A word-for-word version gives you \"Not have had time to cook.\" The natural English version is \"I didn't have time to cook.\" The first line shows where the Romanian negation sits. The second tells you what the speaker means.</p>\n<p>LearnDex shows both. The literal line sits under the colored sentence, and the natural translation sits under that. Read them in that order.</p>\n<h2 id=\"when-the-literal-line-misleads\">When the literal line misleads</h2>\n<p>Idioms and fixed phrases do not survive a word-for-word move. If a literal reading sounds strange, trust the natural line and go back to the token details only to see which word caused the surprise.</p>\n<p>The study settings let you hide the literal line once you no longer need it.</p>",
+        "toc": [
+          {
+            "id": "two-lines-two-purposes",
+            "title": "Two lines, two purposes"
+          },
+          {
+            "id": "when-the-literal-line-misleads",
+            "title": "When the literal line misleads"
+          }
+        ],
+        "image": "/img/blog/2026/11/literal-translation-vs-natural-translation.webp"
+      },
+      "es": {
+        "lang": "es",
+        "title": "Traducción literal versus traducción natural",
+        "description": "Vea por qué una interpretación palabra por palabra le ayuda a comprender la estructura pero nunca reemplaza el significado real.",
+        "slug": "traducción-literal-versus-traducción-natural",
+        "date": "2026-11-29T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>La traducción literal tiene un trabajo limitado. Te muestra cómo se alinean las piezas de una oración. Nunca debería ser la única traducción que leas.</p>\n<p>TÍTULO Dos líneas, dos propósitos</p>\n<p>Tome \"Nu am avut timp să gătesc\". Una versión palabra por palabra le dice \"No he tenido tiempo de cocinar\". La versión natural en inglés es \"No tuve tiempo de cocinar\". La primera línea muestra dónde se sitúa la negación rumana. El segundo le dice lo que quiere decir el hablante.</p>\n<p>LearnDex muestra ambos. La línea literal se encuentra debajo de la oración coloreada y la traducción natural se encuentra debajo de ella. Léelos en ese orden.</p>\n<p>TÍTULO Cuando la línea literal induce a error</p>\n<p>Los modismos y las frases fijas no sobreviven a un movimiento palabra por palabra. Si una lectura literal suena extraña, confíe en la línea natural y vuelva a los detalles simbólicos sólo para ver qué palabra causó la sorpresa.</p>\n<p>La configuración del estudio le permite ocultar la línea literal una vez que ya no la necesite.</p>",
+        "toc": [],
+        "image": "/img/blog/2026/11/traducción-literal-versus-traducción-natural.webp"
+      },
+      "fi": {
+        "lang": "fi",
+        "title": "Kirjaimellinen käännös vs. luonnollinen käännös",
+        "description": "Katso, miksi sanasta sanaan renderöinti auttaa ymmärtämään rakennetta, mutta ei koskaan korvaa todellista merkitystä.",
+        "slug": "kirjaimellinen-käännös-vs-luonnollinen-käännös",
+        "date": "2026-11-29T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Kirjaimellisella käännöksellä on kapea tehtävä. Se näyttää, kuinka lauseen osat asettuvat riviin. Sen ei pitäisi koskaan olla ainoa lukemasi käännös.</p>\n<p>OTSIKKOMERKKI Kaksi riviä, kaksi tarkoitusta</p>\n<p>Ota <code>Nu am avut timp să gătesc.</code> Sanasta sanaan versio antaa sinulle \"Ei ole ehtinyt kokata.\" Luonnollinen englanninkielinen versio on \"Minulla ei ollut aikaa kokata\". Ensimmäinen rivi näyttää, missä romanian negaatio sijaitsee. Toinen kertoo, mitä puhuja tarkoittaa.</p>\n<p>LearnDex näyttää molemmat. Kirjaimellinen viiva on värillisen lauseen alla ja luonnollinen käännös sen alla. Lue ne tässä järjestyksessä.</p>\n<p>OTSIKKO Kun kirjaimellinen rivi johtaa harhaan</p>\n<p>Idioomit ja kiinteät lauseet eivät kestä sanasta sanaan siirtymistä. Jos kirjaimellinen lukema kuulostaa oudolta, luota luonnolliseen linjaan ja palaa merkkien yksityiskohtiin vain nähdäksesi, mikä sana aiheutti yllätyksen.</p>\n<p>Opiskeluasetusten avulla voit piilottaa kirjaimellisen rivin, kun et enää tarvitse sitä.</p>",
+        "toc": [],
+        "image": "/img/blog/2026/11/kirjaimellinen-käännös-vs-luonnollinen-käännös.webp"
+      },
+      "fr": {
+        "lang": "fr",
+        "title": "Traduction littérale vs traduction naturelle",
+        "description": "Découvrez pourquoi un rendu mot à mot vous aide à comprendre la structure mais ne remplace jamais le sens réel.",
+        "slug": "traduction-littérale-vs-traduction-naturelle",
+        "date": "2026-11-29T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>La traduction littérale a un travail restreint. Il vous montre comment les morceaux d’une phrase s’alignent. Cela ne devrait jamais être la seule traduction que vous lisez.</p>\n<h2 id=\"deux-lignes-deux-objectifs\">Deux lignes, deux objectifs</h2>\n<p>Prenez « Nu am avut timp să gătesc ». Une version mot pour mot vous donne « Je n'ai pas eu le temps de cuisiner ». La version anglaise naturelle est \"Je n'ai pas eu le temps de cuisiner\". La première ligne montre où se situe la négation roumaine. La seconde vous indique ce que veut dire l’orateur.</p>\n<p>LearnDex montre les deux. La ligne littérale se trouve sous la phrase colorée, et la traduction naturelle se trouve en dessous. Lisez-les dans cet ordre.</p>\n<h2 id=\"quand-la-ligne-littérale-induit-en-erreur\">Quand la ligne littérale induit en erreur</h2>\n<p>Les expressions idiomatiques et les expressions fixes ne survivent pas à un mouvement mot à mot. Si une lecture littérale semble étrange, faites confiance à la ligne naturelle et revenez aux détails symboliques uniquement pour voir quel mot a causé la surprise.</p>\n<p>Les paramètres d'étude vous permettent de masquer la ligne littérale une fois que vous n'en avez plus besoin.</p>",
+        "toc": [
+          {
+            "id": "deux-lignes-deux-objectifs",
+            "title": "Deux lignes, deux objectifs"
+          },
+          {
+            "id": "quand-la-ligne-littérale-induit-en-erreur",
+            "title": "Quand la ligne littérale induit en erreur"
+          }
+        ],
+        "image": "/img/blog/2026/11/traduction-littérale-vs-traduction-naturelle.webp"
+      },
+      "it": {
+        "lang": "it",
+        "title": "Traduzione letterale vs. traduzione naturale",
+        "description": "Scopri perché una resa parola per parola ti aiuta a comprendere la struttura ma non sostituisce mai il significato reale.",
+        "slug": "traduzione-letterale-vs-traduzione-naturale",
+        "date": "2026-11-29T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>La traduzione letterale ha un compito ristretto. Ti mostra come si allineano i pezzi di una frase. Non dovrebbe mai essere l’unica traduzione che leggi.</p>\n<p>INTESTAZIONE Due linee, due scopi</p>\n<p>Prendi \"Nu am avut timp să gătesc\". Una versione letterale ti dice \"Non ho avuto il tempo di cucinare\". La versione inglese naturale è \"Non ho avuto tempo di cucinare\". La prima riga mostra dove si trova la negazione rumena. Il secondo ti dice cosa significa chi parla.</p>\n<p>LearnDex mostra entrambi. La linea letterale si trova sotto la frase colorata e la traduzione naturale si trova sotto quella. Leggili in quest'ordine.</p>\n<h2 id=\"quando-la-linea-letterale-inganna\">Quando la linea letterale inganna</h2>\n<p>I modi di dire e le frasi fisse non sopravvivono al passaggio parola per parola. Se una lettura letterale sembra strana, fidati della linea naturale e torna ai dettagli simbolici solo per vedere quale parola ha causato la sorpresa.</p>\n<p>Le impostazioni di studio ti consentono di nascondere la linea letterale quando non ti serve più.</p>",
+        "toc": [
+          {
+            "id": "quando-la-linea-letterale-inganna",
+            "title": "Quando la linea letterale inganna"
+          }
+        ],
+        "image": "/img/blog/2026/11/traduzione-letterale-vs-traduzione-naturale.webp"
+      },
+      "nl": {
+        "lang": "nl",
+        "title": "Letterlijke vertaling versus natuurlijke vertaling",
+        "description": "Ontdek waarom een ​​woord-voor-woord-weergave u helpt de structuur te begrijpen, maar nooit de werkelijke betekenis vervangt.",
+        "slug": "letterlijke-vertaling-versus-natuurlijke-vertaling",
+        "date": "2026-11-29T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Letterlijke vertaling heeft een beperkte taak. Het laat zien hoe de stukjes van een zin in de rij staan. Het mag nooit de enige vertaling zijn die u leest.</p>\n<h2 id=\"twee-lijnen-twee-doeleinden\">Twee lijnen, twee doeleinden</h2>\n<p>Neem 'Nu am avut timp să gătesc.' Een woord-voor-woord-versie geeft je \"Geen tijd gehad om te koken.\" De natuurlijke Engelse versie is: \"Ik had geen tijd om te koken.\" De eerste regel laat zien waar de Roemeense ontkenning zit. De tweede vertelt je wat de spreker bedoelt.</p>\n<p>LearnDex laat beide zien. De letterlijke lijn staat onder de gekleurde zin, en de natuurlijke vertaling daaronder. Lees ze in die volgorde.</p>\n<h2 id=\"wanneer-de-letterlijke-regel-misleidend-is\">Wanneer de letterlijke regel misleidend is</h2>\n<p>Idioom en vaste zinnen overleven een woord-voor-woord beweging niet. Als een letterlijke lezing vreemd klinkt, vertrouw dan op de natuurlijke regel en ga terug naar de tokendetails om te zien welk woord de verrassing veroorzaakte.</p>\n<p>Met de studie-instellingen kun je de letterlijke regel verbergen zodra je deze niet langer nodig hebt.</p>",
+        "toc": [
+          {
+            "id": "twee-lijnen-twee-doeleinden",
+            "title": "Twee lijnen, twee doeleinden"
+          },
+          {
+            "id": "wanneer-de-letterlijke-regel-misleidend-is",
+            "title": "Wanneer de letterlijke regel misleidend is"
+          }
+        ],
+        "image": "/img/blog/2026/11/letterlijke-vertaling-versus-natuurlijke-vertaling.webp"
+      },
+      "pl": {
+        "lang": "pl",
+        "title": "Tłumaczenie dosłowne a tłumaczenie naturalne",
+        "description": "Zobacz, dlaczego renderowanie słowo w słowo pomaga zrozumieć strukturę, ale nigdy nie zastępuje prawdziwego znaczenia.",
+        "slug": "tłumaczenie-dosłowne-a-tłumaczenie-naturalne",
+        "date": "2026-11-29T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Tłumaczenie dosłowne ma wąskie zadanie. Pokazuje, jak układają się elementy zdania. To nigdy nie powinno być jedynym tłumaczeniem, które czytasz.</p>\n<h2 id=\"dwie-linijki-dwa-cele\">Dwie linijki, dwa cele</h2>\n<p>Weźmy „Nu am avut timp să gătesc”. W wersji dosłownej dowiesz się: „Nie miałem czasu gotować”. Naturalna angielska wersja brzmi: „Nie miałem czasu gotować”. Pierwsza linia pokazuje, gdzie znajduje się rumuńska negacja. Drugi mówi, co ma na myśli mówiący.</p>\n<p>LearnDex pokazuje oba. Linia dosłowna znajduje się pod kolorowym zdaniem, a tłumaczenie naturalne pod nim. Przeczytaj je w tej kolejności.</p>\n<p>NAGŁÓWEK Kiedy dosłowna linia wprowadza w błąd</p>\n<p>Idiomy i ustalone wyrażenia nie przetrwają przeniesienia słowo w słowo. Jeśli dosłowne odczytanie brzmi dziwnie, zaufaj naturalnej linii i wróć do symbolicznych szczegółów, aby zobaczyć, które słowo spowodowało niespodziankę.</p>\n<p>Ustawienia badania pozwalają ukryć dosłowną linię, gdy już jej nie potrzebujesz.</p>",
+        "toc": [
+          {
+            "id": "dwie-linijki-dwa-cele",
+            "title": "Dwie linijki, dwa cele"
+          }
+        ],
+        "image": "/img/blog/2026/11/tłumaczenie-dosłowne-a-tłumaczenie-naturalne.webp"
+      },
+      "ro": {
+        "lang": "ro",
+        "title": "Traducere literală vs traducere naturală",
+        "description": "Vedeți de ce o redare cuvânt cu cuvânt vă ajută să înțelegeți structura, dar nu înlocuiește niciodată sensul real.",
+        "slug": "traducere-literală-vs-traducere-naturală",
+        "date": "2026-11-29T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Traducerea literală are o treabă restrânsă. Vă arată cum se aliniază fragmentele unei propoziții. Nu ar trebui să fie niciodată singura traducere pe care o citești.</p>\n<h2 id=\"două-rânduri-două-scopuri\">Două rânduri, două scopuri</h2>\n<p>Luați <code>Nu am avut timp să gătesc.</code> O versiune cuvânt cu cuvânt vă oferă „Nu am avut timp să gătiți”. Versiunea naturală în engleză este „Nu am avut timp să gătesc”. Prima linie arată unde se află negația românească. Al doilea vă spune ce înseamnă vorbitorul.</p>\n<p>LearnDex le arată pe ambele. Linia literală se află sub propoziția colorată, iar traducerea naturală se află sub aceasta. Citiți-le în această ordine.</p>\n<h2 id=\"când-linia-literală-induce-în-eroare\">Când linia literală induce în eroare</h2>\n<p>Idiomurile și expresiile fixe nu supraviețuiesc unei mișcări cuvânt cu cuvânt. Dacă o lectură literală sună ciudat, ai încredere în linia naturală și întoarce-te la detaliile simbolului doar pentru a vedea care cuvânt a provocat surpriza.</p>\n<p>Setările de studiu vă permit să ascundeți linia literală atunci când nu mai aveți nevoie de ea.</p>",
+        "toc": [
+          {
+            "id": "două-rânduri-două-scopuri",
+            "title": "Două rânduri, două scopuri"
+          },
+          {
+            "id": "când-linia-literală-induce-în-eroare",
+            "title": "Când linia literală induce în eroare"
+          }
+        ],
+        "image": "/img/blog/2026/11/traducere-literală-vs-traducere-naturală.webp"
+      },
+      "sv": {
+        "lang": "sv",
+        "title": "Bokstavlig översättning kontra naturlig översättning",
+        "description": "Se varför en ord-för-ord-rendering hjälper dig att förstå struktur men aldrig ersätter den verkliga innebörden.",
+        "slug": "bokstavlig-översättning-kontra-naturlig-översättning",
+        "date": "2026-11-29T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Bokstavlig översättning har ett smalt jobb. Den visar hur bitarna i en mening radas upp. Det bör aldrig vara den enda översättningen du läser.</p>\n<p>RUBRIK Två rader, två syften</p>\n<p>Ta <code>Nu am avut timp să gătesc.</code> En ord-för-ord-version ger dig \"Har inte hunnit laga mat.\" Den naturliga engelska versionen är \"Jag hade inte tid att laga mat.\" Den första raden visar var den rumänska negationen sitter. Den andra talar om vad talaren menar.</p>\n<p>LearnDex visar båda. Den bokstavliga linjen sitter under den färgade meningen, och den naturliga översättningen sitter under den. Läs dem i den ordningen.</p>\n<p>RUBRIK När den bokstavliga raden vilseleder</p>\n<p>Idiom och fasta fraser överlever inte ett ord-för-ord-drag. Om en bokstavlig läsning låter konstigt, lita på den naturliga linjen och gå tillbaka till tokendetaljerna bara för att se vilket ord som orsakade överraskningen.</p>\n<p>Studieinställningarna låter dig dölja den bokstavliga raden när du inte längre behöver den.</p>",
+        "toc": [],
+        "image": "/img/blog/2026/11/bokstavlig-översättning-kontra-naturlig-översättning.webp"
+      },
+      "tr": {
+        "lang": "tr",
+        "title": "Kelimesi kelimesine ve doğal çeviri",
+        "description": "Kelimesi kelimesine çeviri yapıyı anlamanı sağlar ama gerçek anlamın yerini almaz.",
+        "slug": "kelimesi-kelimesine-ve-doğal-çeviri",
+        "date": "2026-11-29T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Edebi çevirinin dar bir işi vardır. Bir cümlenin parçalarının nasıl sıralandığını gösterir. Okuduğunuz tek çeviri asla bu olmamalıdır.</p>\n<h2 id=\"i̇ki-satır-iki-amaç\">İki satır, iki amaç</h2>\n<p>'Nu am avut timp să gătesc' örneğini ele alalım. Kelimesi kelimesine versiyonu size \"Yemek pişirmek için zamanım olmadı\" ifadesini verir. Doğal İngilizce versiyonu \"Yemek yapacak zamanım olmadı.\" İlk satır Romanya'nın olumsuzluğunun nerede olduğunu gösteriyor. İkincisi size konuşmacının ne demek istediğini söyler.</p>\n<p>LearnDex her ikisini de gösterir. Gerçek satır renkli cümlenin altında yer alır ve doğal çeviri de onun altında bulunur. Bunları bu sırayla okuyun.</p>\n<h2 id=\"gerçek-satır-yanıltıcı-olduğunda\">Gerçek satır yanıltıcı olduğunda</h2>\n<p>Deyimler ve sabit ifadeler, kelimesi kelimesine aktarıldığında hayatta kalamaz. Kelimenin tam anlamıyla okumak tuhaf geliyorsa, doğal çizgiye güvenin ve yalnızca hangi kelimenin sürprize neden olduğunu görmek için simgesel ayrıntılara geri dönün.</p>\n<p>Çalışma ayarları, artık ihtiyacınız kalmadığında gerçek satırı gizlemenize olanak tanır.</p>",
+        "toc": [
+          {
+            "id": "i̇ki-satır-iki-amaç",
+            "title": "İki satır, iki amaç"
+          },
+          {
+            "id": "gerçek-satır-yanıltıcı-olduğunda",
+            "title": "Gerçek satır yanıltıcı olduğunda"
+          }
+        ],
+        "image": "/img/blog/2026/11/kelimesi-kelimesine-ve-doğal-çeviri.webp"
+      }
+    }
+  },
+  {
+    "key": "reading-the-colors",
+    "categories": [
+      "learning"
+    ],
+    "tags": [
+      "sentences",
+      "study"
+    ],
+    "translations": {
+      "ar": {
+        "lang": "ar",
+        "title": "كيفية قراءة الرموز الملونة",
+        "description": "كل لون في الجملة له وظيفة. إليك ما يعنيه النفي والفعل والمفعول والمعدل.",
+        "slug": "كيفية-قراءة-الرموز-الملونة",
+        "date": "2026-11-28T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>يعني كل من اللون الأحمر والأخضر والعنبر والبنفسجي والأزرق شيئًا ما في جملة LearnDex. يشير اللون الأحمر إلى النفي، ويشير اللون الأخضر إلى الفعل، ويشير اللون الأصفر إلى الكائن، ويشير اللون البنفسجي إلى المعدل، ويشير اللون الأزرق إلى الموضوع. يحتوي اللون الأصفر على الكلمات النحوية، وموصلات العلامات، ويغطي اللون الرمادي كل شيء آخر.</p>\n<h2 id=\"اقرأ-الجملة-قبل-وسيلة-الإيضاح\">اقرأ الجملة قبل وسيلة الإيضاح</h2>\n<p>جرب <code>Nu am avut timp să gătesc</code>. اللون الأحمر <code>Nu</code> يعين النفي. اللون الأخضر <code>am avut</code> يحمل صيغة التوتر. العنبر \"تيمب\" هو الشيء المفقود، والبنفسجي \"سا جيتيسك\" يقول ما لم يحدث. يمكنك متابعة المعنى دون فتح كتاب النحو.</p>\n<h2 id=\"استخدم-وسيلة-الإيضاح-كمرشح\">استخدم وسيلة الإيضاح كمرشح</h2>\n<p>اضغط على لون في وسيلة الإيضاح وسيضيء كل رمز مميز في تلك المجموعة. يعد هذا مفيدًا للعثور على كل موضوع في الجملة أو التحقق من عدد المرات التي تستخدم فيها اللغة الرابط.</p>\n<p>تظهر نفس اللوحة في مثال الصفحة الرئيسية وفي صفحات التعلم عبر الخريطة، بحيث تظل الألوان مألوفة عند التنقل بينها.</p>",
+        "toc": [
+          {
+            "id": "اقرأ-الجملة-قبل-وسيلة-الإيضاح",
+            "title": "اقرأ الجملة قبل وسيلة الإيضاح"
+          },
+          {
+            "id": "استخدم-وسيلة-الإيضاح-كمرشح",
+            "title": "استخدم وسيلة الإيضاح كمرشح"
+          }
+        ],
+        "image": "/img/blog/2026/11/كيفية-قراءة-الرموز-الملونة.webp"
+      },
+      "de": {
+        "lang": "de",
+        "title": "So lesen Sie die farbigen Spielsteine",
+        "description": "Jede Farbe in einem Satz hat eine Aufgabe. Hier erfahren Sie, was Negation, Verb, Objekt und Modifikator bedeuten.",
+        "slug": "so-lesen-sie-die-farbigen-spielsteine",
+        "date": "2026-11-28T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Rot, Grün, Bernstein, Violett und Blau bedeuten in einem LearnDex-Satz jeweils etwas. Rot markiert die Verneinung, Grün markiert das Verb, Gelb markiert das Objekt, Violett markiert einen Modifikator und Blau markiert das Subjekt. Gelb enthält Grammatikwörter, markiert Konnektoren und Grau deckt alles andere ab.</p>\n<p>ÜBERSCHRIFT Lesen Sie den Satz vor der Legende</p>\n<p>Versuchen Sie es mit „Nu am avut timp să gătesc“. Das rote „Nu“ setzt die Negation. Das grüne „am avut“ steht für die Zeitform. Das bernsteinfarbene „timp“ ist das, was fehlte, und das violette „să gătesc“ sagt, was nicht passiert ist. Sie können der Bedeutung folgen, ohne ein Grammatikbuch öffnen zu müssen.</p>\n<h2 id=\"verwenden-sie-die-legende-als-filter\">Verwenden Sie die Legende als Filter</h2>\n<p>Tippen Sie auf eine Farbe in der Legende und jeder Token in dieser Gruppe leuchtet auf. Dies ist nützlich, um jedes Subjekt in einem Satz zu finden oder um zu überprüfen, wie oft eine Sprache einen Konnektor verwendet.</p>\n<p>Auf dem Startseitenbeispiel und auf den kartenübergreifenden Lernseiten wird dieselbe Palette angezeigt, sodass die Farben vertraut bleiben, wenn Sie zwischen ihnen wechseln.</p>",
+        "toc": [
+          {
+            "id": "verwenden-sie-die-legende-als-filter",
+            "title": "Verwenden Sie die Legende als Filter"
+          }
+        ],
+        "image": "/img/blog/2026/11/so-lesen-sie-die-farbigen-spielsteine.webp"
+      },
+      "en": {
+        "lang": "en",
+        "title": "How to read the colored tokens",
+        "description": "Every color in a sentence has a job. Here is what negation, verb, object and modifier mean.",
+        "slug": "how-to-read-the-colored-tokens",
+        "date": "2026-11-28T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Red, green, amber, violet and blue each mean something in a LearnDex sentence. Red marks negation, green marks the verb, amber marks the object, violet marks a modifier and blue marks the subject. Yellow holds grammar words, slate marks connectors, and gray covers everything else.</p>\n<h2 id=\"read-the-sentence-before-the-legend\">Read the sentence before the legend</h2>\n<p>Try <code>Nu am avut timp să gătesc.</code> The red <code>Nu</code> sets the negation. Green <code>am avut</code> carries the tense. Amber <code>timp</code> is the thing that was missing, and violet <code>să gătesc</code> says what did not happen. You can follow the meaning without opening a grammar book.</p>\n<h2 id=\"use-the-legend-as-a-filter\">Use the legend as a filter</h2>\n<p>Tap a color in the legend and every token in that group lights up. This is useful for finding every subject in a sentence or checking how often a language uses a connector.</p>\n<p>The same palette appears on the home page example and on the cross-map Learn pages, so the colors stay familiar when you move between them.</p>",
+        "toc": [
+          {
+            "id": "read-the-sentence-before-the-legend",
+            "title": "Read the sentence before the legend"
+          },
+          {
+            "id": "use-the-legend-as-a-filter",
+            "title": "Use the legend as a filter"
+          }
+        ],
+        "image": "/img/blog/2026/11/how-to-read-the-colored-tokens.webp"
+      },
+      "es": {
+        "lang": "es",
+        "title": "Cómo leer las fichas de colores",
+        "description": "Cada color en una oración tiene un trabajo. Esto es lo que significan negación, verbo, objeto y modificador.",
+        "slug": "cómo-leer-las-fichas-de-colores",
+        "date": "2026-11-28T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Rojo, verde, ámbar, violeta y azul significan algo en una oración de LearnDex. El rojo marca la negación, el verde marca el verbo, el ámbar marca el objeto, el violeta marca un modificador y el azul marca el sujeto. El amarillo contiene palabras gramaticales, la pizarra marca los conectores y el gris cubre todo lo demás.</p>\n<p>ENCABEZADO Lea la frase antes de la leyenda.</p>\n<p>Pruebe \"Nu am avut timp să gătesc\". El \"Nu\" rojo establece la negación. El verde <code>am avut</code> lleva el tiempo. Amber <code>timp</code> es lo que faltaba, y violeta <code>să gătesc</code> dice lo que no sucedió. Puedes seguir el significado sin abrir un libro de gramática.</p>\n<p>TÍTULO Utilice la leyenda como filtro.</p>\n<p>Toca un color en la leyenda y todas las fichas de ese grupo se iluminarán. Esto es útil para encontrar cada sujeto en una oración o comprobar con qué frecuencia un idioma usa un conector.</p>\n<p>La misma paleta aparece en el ejemplo de la página de inicio y en las páginas de aprendizaje entre mapas, por lo que los colores siguen siendo familiares cuando te mueves entre ellas.</p>",
+        "toc": [],
+        "image": "/img/blog/2026/11/cómo-leer-las-fichas-de-colores.webp"
+      },
+      "fi": {
+        "lang": "fi",
+        "title": "Kuinka lukea värillisiä tokeneja",
+        "description": "Jokaisella lauseen värillä on tehtävänsä. Tässä on mitä negaatio, verbi, objekti ja muuntaja tarkoittavat.",
+        "slug": "kuinka-lukea-värillisiä-tokeneja",
+        "date": "2026-11-28T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Punainen, vihreä, keltainen, violetti ja sininen tarkoittavat kumpikin jotain LearnDex-lauseessa. Punainen merkitsee negaatiota, vihreä merkitsee verbiä, keltainen merkitsee kohdetta, violetti merkitsee muuntajaa ja sininen merkitsee aihetta. Keltainen sisältää kieliopin sanat, liuskekivimerkkien liittimet ja harmaa peittää kaiken muun.</p>\n<p>OTSIKKO Lue legendan edessä oleva lause</p>\n<p>Kokeile \"Nu am avut timp să gătesc\". Punainen \"Nu\" asettaa negation. Vihreä \"am avut\" kantaa jännityksen. Amber \"timp\" on se, joka puuttui, ja violetti \"să gătesc\" kertoo mitä ei tapahtunut. Voit seurata merkitystä avaamatta kielioppikirjaa.</p>\n<p>OTSIKKO Käytä selitystä suodattimena</p>\n<p>Napauta selitteen väriä ja jokainen kyseisen ryhmän merkki syttyy. Tämä on hyödyllistä, kun etsit lauseen jokaisen aiheen tai tarkistat, kuinka usein kieli käyttää liitintä.</p>\n<p>Sama paletti näkyy etusivuesimerkissä ja ristikarttaoppisivuilla, joten värit pysyvät tutuina niiden välillä liikkuessa.</p>",
+        "toc": [],
+        "image": "/img/blog/2026/11/kuinka-lukea-värillisiä-tokeneja.webp"
+      },
+      "fr": {
+        "lang": "fr",
+        "title": "Comment lire les jetons colorés",
+        "description": "Chaque couleur dans une phrase a une fonction. Voici ce que signifient la négation, le verbe, l'objet et le modificateur.",
+        "slug": "comment-lire-les-jetons-colorés",
+        "date": "2026-11-28T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Le rouge, le vert, l'ambre, le violet et le bleu signifient chacun quelque chose dans une phrase LearnDex. Le rouge marque la négation, le vert marque le verbe, l'ambre marque l'objet, le violet marque un modificateur et le bleu marque le sujet. Le jaune contient les mots de grammaire, l'ardoise marque les connecteurs et le gris couvre tout le reste.</p>\n<h2 id=\"lire-la-phrase-avant-la-légende\">Lire la phrase avant la légende</h2>\n<p>Essayez <code>Nu am avut timp să gătesc.</code> Le <code>Nu</code> rouge définit la négation. Le vert « am avut » porte le temps. L'ambre « timp » est la chose qui manquait, et le violet « să gătesc » dit ce qui ne s'est pas produit. Vous pouvez suivre le sens sans ouvrir un livre de grammaire.</p>\n<h2 id=\"utiliser-la-légende-comme-filtre\">Utiliser la légende comme filtre</h2>\n<p>Appuyez sur une couleur dans la légende et chaque jeton de ce groupe s'allumera. Ceci est utile pour trouver chaque sujet dans une phrase ou vérifier à quelle fréquence une langue utilise un connecteur.</p>\n<p>La même palette apparaît sur l'exemple de page d'accueil et sur les pages d'apprentissage croisées, de sorte que les couleurs restent familières lorsque vous vous déplacez entre elles.</p>",
+        "toc": [
+          {
+            "id": "lire-la-phrase-avant-la-légende",
+            "title": "Lire la phrase avant la légende"
+          },
+          {
+            "id": "utiliser-la-légende-comme-filtre",
+            "title": "Utiliser la légende comme filtre"
+          }
+        ],
+        "image": "/img/blog/2026/11/comment-lire-les-jetons-colorés.webp"
+      },
+      "it": {
+        "lang": "it",
+        "title": "Come leggere i gettoni colorati",
+        "description": "Ogni colore in una frase ha un lavoro. Ecco cosa significano negazione, verbo, oggetto e modificatore.",
+        "slug": "come-leggere-i-gettoni-colorati",
+        "date": "2026-11-28T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Rosso, verde, ambra, viola e blu significano ciascuno qualcosa in una frase LearnDex. Il rosso indica la negazione, il verde indica il verbo, l'ambra indica l'oggetto, il viola indica un modificatore e il blu indica il soggetto. Il giallo contiene le parole grammaticali, l'ardesia segna i connettori e il grigio copre tutto il resto.</p>\n<p>INTESTAZIONE Leggi la frase prima della legenda</p>\n<p>Prova <code>Nu am avut timp să gătesc.</code> Il rosso <code>Nu</code> imposta la negazione. Il verde \"am avut\" porta il tempo verbale. Il <code>timp</code> ambrato è quello che mancava, e il viola <code>să gătesc</code> dice quello che non è successo. Puoi seguire il significato senza aprire un libro di grammatica.</p>\n<h2 id=\"usa-la-legenda-come-filtro\">Usa la legenda come filtro</h2>\n<p>Tocca un colore nella legenda e ogni token di quel gruppo si illuminerà. Ciò è utile per trovare ogni soggetto in una frase o verificare quanto spesso una lingua utilizza un connettore.</p>\n<p>La stessa tavolozza appare nell'esempio della home page e nelle pagine di apprendimento su mappe incrociate, quindi i colori rimangono familiari quando ti sposti tra di loro.</p>",
+        "toc": [
+          {
+            "id": "usa-la-legenda-come-filtro",
+            "title": "Usa la legenda come filtro"
+          }
+        ],
+        "image": "/img/blog/2026/11/come-leggere-i-gettoni-colorati.webp"
+      },
+      "nl": {
+        "lang": "nl",
+        "title": "Hoe de gekleurde fiches te lezen",
+        "description": "Elke kleur in een zin heeft een functie. Dit is wat ontkenning, werkwoord, object en modificator betekenen.",
+        "slug": "hoe-de-gekleurde-fiches-te-lezen",
+        "date": "2026-11-28T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Rood, groen, amber, violet en blauw betekenen elk iets in een LearnDex-zin. Rood markeert ontkenning, groen markeert het werkwoord, oranje markeert het object, violet markeert een modificator en blauw markeert het onderwerp. Geel bevat grammaticawoorden, leisteen markeert connectoren en grijs bedekt al het andere.</p>\n<p>KOPMERK Lees de zin vóór de legenda</p>\n<p>Probeer 'Nu am avut timp să gătesc.' De rode 'Nu' stelt de ontkenning in. Groen 'am avut' draagt ​​de tijd. Amberkleurig <code>timp</code> is het ding dat ontbrak, en violet <code>să gătesc</code> zegt wat er niet is gebeurd. Je kunt de betekenis volgen zonder een grammaticaboek te openen.</p>\n<h2 id=\"gebruik-de-legenda-als-filter\">Gebruik de legenda als filter</h2>\n<p>Tik op een kleur in de legenda en elk token in die groep licht op. Dit is handig om elk onderwerp in een zin te vinden of om te controleren hoe vaak een taal een connector gebruikt.</p>\n<p>Hetzelfde palet verschijnt op het voorbeeld van de startpagina en op de leerpagina's met meerdere kaarten, zodat de kleuren bekend blijven als u ertussen beweegt.</p>",
+        "toc": [
+          {
+            "id": "gebruik-de-legenda-als-filter",
+            "title": "Gebruik de legenda als filter"
+          }
+        ],
+        "image": "/img/blog/2026/11/hoe-de-gekleurde-fiches-te-lezen.webp"
+      },
+      "pl": {
+        "lang": "pl",
+        "title": "Jak czytać kolorowe żetony",
+        "description": "Każdy kolor w zdaniu ma swoje zadanie. Oto, co oznaczają negacja, czasownik, dopełnienie i modyfikator.",
+        "slug": "jak-czytać-kolorowe-żetony",
+        "date": "2026-11-28T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Kolory czerwony, zielony, bursztynowy, fioletowy i niebieski oznaczają coś w zdaniu LearnDex. Kolor czerwony oznacza negację, kolor zielony czasownik, kolor bursztynowy dopełnienie, kolor fioletowy modyfikator, a kolor niebieski podmiot. Żółty zawiera słowa gramatyczne, łupek oznacza złącza, a szary obejmuje wszystko inne.</p>\n<p>NAGŁÓWEK Przeczytaj zdanie przed legendą</p>\n<p>Spróbuj <code>Nu am avut timp să gătesc.</code> Czerwone <code>Nu</code> ustawia negację. Zielone „am avut” niesie ze sobą napięcie. Bursztynowe „timp” jest tym, czego brakowało, a fioletowe „să gătesc” mówi, co się nie wydarzyło. Możesz śledzić znaczenie bez otwierania podręcznika do gramatyki.</p>\n<h2 id=\"użyj-legendy-jako-filtra\">Użyj legendy jako filtra</h2>\n<p>Kliknij kolor w legendzie, a wszystkie żetony w tej grupie zaświecą się. Jest to przydatne do znajdowania każdego podmiotu w zdaniu lub sprawdzania, jak często język używa łącznika.</p>\n<p>Ta sama paleta pojawia się na przykładowej stronie głównej i na stronach nauki obejmujących różne mapy, więc kolory pozostają znajome, gdy poruszasz się między nimi.</p>",
+        "toc": [
+          {
+            "id": "użyj-legendy-jako-filtra",
+            "title": "Użyj legendy jako filtra"
+          }
+        ],
+        "image": "/img/blog/2026/11/jak-czytać-kolorowe-żetony.webp"
+      },
+      "ro": {
+        "lang": "ro",
+        "title": "Cum să citești jetoanele colorate",
+        "description": "Fiecare culoare dintr-o propoziție are o treabă. Iată ce înseamnă negația, verbul, obiectul și modificatorul.",
+        "slug": "cum-să-citești-jetoanele-colorate",
+        "date": "2026-11-28T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Roșu, verde, chihlimbar, violet și albastru fiecare înseamnă ceva într-o propoziție LearnDex. Roșu marchează negația, verdele marchează verbul, chihlimbarul marchează obiectul, violetul marchează un modificator și albastru marchează subiectul. Galbenul conține cuvintele gramaticale, ardezia marchează conectorii, iar griul acoperă orice altceva.</p>\n<p>CAPITOLUL MARCA Citiți propoziția înaintea legendei</p>\n<p>Încercați <code>Nu am avut timp să gătesc.</code> <code>Nu</code> roșu stabilește negația. Verde <code>am avut</code> poartă timpul. Chihlimbarul <code>timp</code> este lucrul care lipsea, iar violet <code>să gătesc</code> spune ce nu s-a întâmplat. Puteți urmări sensul fără a deschide o carte de gramatică.</p>\n<h2 id=\"utilizați-legenda-ca-filtru\">Utilizați legenda ca filtru</h2>\n<p>Atingeți o culoare din legendă și fiecare jeton din acel grup se aprinde. Acest lucru este util pentru a găsi fiecare subiect dintr-o propoziție sau pentru a verifica cât de des o limbă folosește un conector.</p>\n<p>Aceeași paletă apare pe exemplul paginii de pornire și pe paginile de învățare încrucișate, astfel încât culorile rămân familiare atunci când vă deplasați între ele.</p>",
+        "toc": [
+          {
+            "id": "utilizați-legenda-ca-filtru",
+            "title": "Utilizați legenda ca filtru"
+          }
+        ],
+        "image": "/img/blog/2026/11/cum-să-citești-jetoanele-colorate.webp"
+      },
+      "sv": {
+        "lang": "sv",
+        "title": "Hur man läser de färgade polletterna",
+        "description": "Varje färg i en mening har ett jobb. Här är vad negation, verb, objekt och modifierare betyder.",
+        "slug": "hur-man-läser-de-färgade-polletterna",
+        "date": "2026-11-28T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Rött, grönt, bärnsten, violett och blått betyder något i en LearnDex-mening. Rött markerar negation, grönt markerar verbet, bärnsten markerar objektet, violett markerar en modifierare och blå markerar subjektet. Gult innehåller grammatikord, skiffer markerar kopplingar och grått täcker allt annat.</p>\n<p>HUVUDMÄRKE Läs meningen före legenden</p>\n<p>Prova <code>Nu am avut timp să gătesc.</code> Det röda <code>Nu</code> anger negationen. Grön <code>am avut</code> bär spänningen. Amber <code>timp</code> är det som saknades, och violetta <code>să gătesc</code> säger vad som inte hände. Du kan följa innebörden utan att öppna en grammatikbok.</p>\n<h2 id=\"använd-förklaringen-som-ett-filter\">Använd förklaringen som ett filter</h2>\n<p>Tryck på en färg i förklaringen och varje token i den gruppen tänds. Detta är användbart för att hitta varje ämne i en mening eller kontrollera hur ofta ett språk använder en koppling.</p>\n<p>Samma palett visas på startsidans exempel och på lär-sidorna för korskartan, så att färgerna förblir bekanta när du flyttar mellan dem.</p>",
+        "toc": [
+          {
+            "id": "använd-förklaringen-som-ett-filter",
+            "title": "Använd förklaringen som ett filter"
+          }
+        ],
+        "image": "/img/blog/2026/11/hur-man-läser-de-färgade-polletterna.webp"
+      },
+      "tr": {
+        "lang": "tr",
+        "title": "Renkli kelimeleri okumak",
+        "description": "Cümledeki her rengin bir görevi var. Olumsuzlama, fiil, nesne ve tamlayıcı ne demek, burada anlatıyoruz.",
+        "slug": "renkli-kelimeleri-okumak",
+        "date": "2026-11-28T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Kırmızı, yeşil, amber, mor ve mavinin her biri LearnDex cümlesinde bir anlam ifade eder. Kırmızı olumsuzlamayı, yeşil fiili, kehribar nesneyi, mor değiştiriciyi ve mavi de özneyi işaret eder. Sarı dilbilgisi sözcüklerini tutar, yazı tahtası bağlayıcıları işaretler ve gri ise diğer her şeyi kapsar.</p>\n<h2 id=\"açıklamadan-önceki-cümleyi-okuyun\">Açıklamadan önceki cümleyi okuyun</h2>\n<p>'Nu am avut timp să gătesc'i deneyin. Kırmızı 'Nu' olumsuzlamayı belirler. Yeşil 'am avut' zamanı taşır. Amber 'timp' eksik olan şey ve menekşe 'să gătesc' ne olmadığını söylüyor. Gramer kitabını açmadan anlamını takip edebilirsiniz.</p>\n<h2 id=\"açıklamayı-filtre-olarak-kullanın\">Açıklamayı filtre olarak kullanın</h2>\n<p>Açıklamadaki bir renge dokunduğunuzda o gruptaki her jeton yanar. Bu, bir cümledeki her konuyu bulmak veya bir dilin bağlayıcıyı ne sıklıkta kullandığını kontrol etmek için kullanışlıdır.</p>\n<p>Ana sayfa örneğinde ve haritalar arası Öğrenme sayfalarında aynı palet görünür, böylece renkler arasında geçiş yaptığınızda renkler tanıdık kalır.</p>",
+        "toc": [
+          {
+            "id": "açıklamadan-önceki-cümleyi-okuyun",
+            "title": "Açıklamadan önceki cümleyi okuyun"
+          },
+          {
+            "id": "açıklamayı-filtre-olarak-kullanın",
+            "title": "Açıklamayı filtre olarak kullanın"
+          }
+        ],
+        "image": "/img/blog/2026/11/renkli-kelimeleri-okumak.webp"
+      }
+    }
+  },
+  {
+    "key": "why-sentences-win",
+    "categories": [
+      "learning"
+    ],
+    "tags": [
+      "sentences",
+      "study"
+    ],
+    "translations": {
+      "ar": {
+        "lang": "ar",
+        "title": "لماذا تتفوق الجمل على قوائم الكلمات",
+        "description": "قوائم الكلمات تتلاشى بسرعة. الجمل الحقيقية تمنحك السياق والقواعد والذاكرة في حزمة واحدة صغيرة.",
+        "slug": "لماذا-تتفوق-الجمل-على-قوائم-الكلمات",
+        "date": "2026-11-27T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>ابحث عن الكلمة الرومانية <code>timp</code> في القاموس وستحصل على سطر واحد: الوقت. اقرأ Nu am avut timp să gătesc. وستحصل على النفي والفعل الماضي والمفعول به وشرط الغرض في سبع كلمات. يقوم LearnDex ببناء تشكيلات حول الجمل لأن القواعد النحوية الإضافية تأتي مجانية مع السياق.</p>\n<h2 id=\"الكلمات-تحمل-جيرانها\">الكلمات تحمل جيرانها</h2>\n<p>في الجملة أعلاه، `am avut' هي العبارة الفعلية، و'timp' هي ما كان مفقودًا، و'să gătesc' تقول ما لا يمكن أن يحدث. اضغط على الرمز المميز في عرض الدراسة وستحصل على الكلمة والدور والشكل. يخبرك اللون بنفس الشيء قبل النقر.</p>\n<h2 id=\"ما-يلتصق\">ما يلتصق</h2>\n<p>من المرجح أن تتذكر عبارة \"Nu am avut timp să gătesc\" عندما تحتاج إليها، لأنك رأيتها تعمل بالفعل. إدخال القائمة لا يحتوي على حالة مرفقة.</p>\n<p>يقوم LearnDex بشحن 2052 بطاقة توضيحية عبر تسع لغات مستهدفة. كل بطاقة هي جملة أولا. ابدأ بالطوابق A1 واضغط على الكلمات التي لا تعرفها.</p>",
+        "toc": [
+          {
+            "id": "الكلمات-تحمل-جيرانها",
+            "title": "الكلمات تحمل جيرانها"
+          },
+          {
+            "id": "ما-يلتصق",
+            "title": "ما يلتصق"
+          }
+        ],
+        "image": "/img/blog/2026/11/لماذا-تتفوق-الجمل-على-قوائم-الكلمات.webp"
+      },
+      "de": {
+        "lang": "de",
+        "title": "Warum Sätze Wortlisten schlagen",
+        "description": "Wortlisten verblassen schnell. Echte Sätze bieten Ihnen Kontext, Grammatik und Gedächtnis in einem kleinen Paket.",
+        "slug": "warum-sätze-wortlisten-schlagen",
+        "date": "2026-11-27T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Schlagen Sie das rumänische Wort „timp“ in einem Wörterbuch nach und Sie erhalten eine Zeile: Zeit. Lesen Sie „Nu am avut timp să gătesc.“ und Sie erhalten eine Verneinung, eine Vergangenheitsform, einen Objekt- und einen Zwecksatz in sieben Wörtern. LearnDex erstellt Decks rund um Sätze, da diese zusätzliche Grammatik im Kontext enthalten ist.</p>\n<p>ÜBERSCHRIFT: Worte tragen ihre Nachbarn</p>\n<p>Im obigen Satz ist „am avut“ die Verbalphrase, „timp“ fehlte und „să gătesc“ sagt, was nicht passieren konnte. Tippen Sie in der Studienansicht auf ein Token und Sie erhalten dessen Lemma, Rolle und Morphologie. Die Farbe sagt Ihnen dasselbe, bevor Sie tippen.</p>\n<p>ÜBERSCHRIFT Was hängenbleibt</p>\n<p>Es ist wahrscheinlicher, dass Sie sich an „Nu am avut timp să gătesc“ erinnern, wenn Sie es brauchen, weil Sie bereits gesehen haben, wie es funktioniert. Einem Listeneintrag ist keine Situation zugeordnet.</p>\n<p>LearnDex liefert 2.052 kommentierte Karten in neun Zielsprachen. Jede Karte ist zunächst ein Satz. Beginnen Sie mit den A1-Decks und tippen Sie auf die Wörter, die Sie nicht kennen.</p>",
+        "toc": [],
+        "image": "/img/blog/2026/11/warum-sätze-wortlisten-schlagen.webp"
+      },
+      "en": {
+        "lang": "en",
+        "title": "Why sentences beat word lists",
+        "description": "Word lists fade fast. Real sentences give you context, grammar and memory in one small package.",
+        "slug": "why-sentences-beat-word-lists",
+        "date": "2026-11-27T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Look up the Romanian word <code>timp</code> in a dictionary and you get one line: time. Read <code>Nu am avut timp să gătesc.</code> and you get negation, a past tense, an object and a purpose clause in seven words. LearnDex builds decks around sentences because that extra grammar comes free with the context.</p>\n<h2 id=\"words-carry-their-neighbors\">Words carry their neighbors</h2>\n<p>In the sentence above, <code>am avut</code> is the verb phrase, <code>timp</code> is what was missing, and <code>să gătesc</code> says what could not happen. Tap a token in the study view and you get its lemma, role and morphology. The color tells you the same thing before you tap.</p>\n<h2 id=\"what-sticks\">What sticks</h2>\n<p>You are more likely to recall <code>Nu am avut timp să gătesc</code> when you need it, because you have already seen it doing work. A list entry has no situation attached.</p>\n<p>LearnDex ships 2,052 annotated cards across nine target languages. Every card is a sentence first. Start with the A1 decks and tap the words you do not know.</p>",
+        "toc": [
+          {
+            "id": "words-carry-their-neighbors",
+            "title": "Words carry their neighbors"
+          },
+          {
+            "id": "what-sticks",
+            "title": "What sticks"
+          }
+        ],
+        "image": "/img/blog/2026/11/why-sentences-beat-word-lists.webp"
+      },
+      "es": {
+        "lang": "es",
+        "title": "Por qué las oraciones ganan a las listas de palabras",
+        "description": "Las listas de palabras se desvanecen rápidamente. Las oraciones reales te brindan contexto, gramática y memoria en un pequeño paquete.",
+        "slug": "por-qué-las-oraciones-ganan-a-las-listas-de-palabras",
+        "date": "2026-11-27T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Busque la palabra rumana \"timp\" en un diccionario y obtendrá una línea: tiempo. Lea \"Nu am avut timp să gătesc.\" y obtendrá una negación, un tiempo pasado, una cláusula de objeto y propósito en siete palabras. LearnDex crea mazos alrededor de oraciones porque esa gramática adicional viene gratis con el contexto.</p>\n<p>TÍTULO Las palabras llevan a sus vecinos</p>\n<p>En la oración anterior, \"am avut\" es la frase verbal, \"timp\" es lo que faltaba y \"să gătesc\" dice lo que no pudo suceder. Toque un token en la vista de estudio y obtendrá su lema, función y morfología. El color te dice lo mismo antes de tocar.</p>\n<p>MARCA DE TÍTULO Lo que se pega</p>\n<p>Es más probable que recuerde \"Nu am avut timp să gătesc\" cuando lo necesite, porque ya lo ha visto funcionando. Una entrada de lista no tiene ninguna situación adjunta.</p>\n<p>LearnDex envía 2052 tarjetas comentadas en nueve idiomas de destino. Cada carta es una frase primero. Comience con los mazos A1 y toque las palabras que no conoce.</p>",
+        "toc": [],
+        "image": "/img/blog/2026/11/por-qué-las-oraciones-ganan-a-las-listas-de-palabras.webp"
+      },
+      "fi": {
+        "lang": "fi",
+        "title": "Miksi lauseet ylittävät sanaluettelot",
+        "description": "Sanaluettelot haalistuvat nopeasti. Oikeat lauseet antavat sinulle kontekstin, kieliopin ja muistin yhdessä pienessä paketissa.",
+        "slug": "miksi-lauseet-ylittävät-sanaluettelot",
+        "date": "2026-11-27T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Etsi romanian sana \"timp\" sanakirjasta ja saat yhden rivin: aika. Lue \"Nu am avut timp să gătesc.\" ja saat negatiivisen, menneisyyden, objektin ja tarkoituksen lausekkeen seitsemässä sanassa. LearnDex rakentaa paketteja lauseiden ympärille, koska tämä ylimääräinen kielioppi tulee ilmaiseksi kontekstin mukana.</p>\n<p>OTSIKKO Sanat kantavat naapureitaan</p>\n<p>Yllä olevassa lauseessa \"am avut\" on verbilause, \"timp\" on se, mikä puuttui, ja \"să gătesc\" sanoo mitä ei voinut tapahtua. Napauta merkkiä tutkimusnäkymässä ja saat sen lemman, roolin ja morfologian. Väri kertoo saman asian ennen kuin kosketat.</p>\n<p>OTSIKKOMERKKI Mitä tarttuu</p>\n<p>Muistat todennäköisemmin \"Nu am avut timp să gătesc\" silloin, kun tarvitset sitä, koska olet jo nähnyt sen tekevän työtä. Listamerkintään ei liity tilannetta.</p>\n<p>LearnDex toimittaa 2 052 huomautuksilla varustettua korttia yhdeksällä kohdekielellä. Jokainen kortti on ensin lause. Aloita A1-paketeista ja napauta sanoja, joita et tiedä.</p>",
+        "toc": [],
+        "image": "/img/blog/2026/11/miksi-lauseet-ylittävät-sanaluettelot.webp"
+      },
+      "fr": {
+        "lang": "fr",
+        "title": "Pourquoi les phrases battent les listes de mots",
+        "description": "Les listes de mots disparaissent rapidement. Les phrases réelles vous donnent du contexte, de la grammaire et de la mémoire dans un seul petit paquet.",
+        "slug": "pourquoi-les-phrases-battent-les-listes-de-mots",
+        "date": "2026-11-27T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Recherchez le mot roumain « timp » dans un dictionnaire et vous obtenez une ligne : heure. Lisez « Nu am avut timp să gătesc. » et vous obtenez une négation, un passé, un objet et une clause de but en sept mots. LearnDex construit des présentations autour de phrases, car cette grammaire supplémentaire est fournie gratuitement avec le contexte.</p>\n<h2 id=\"les-mots-portent-leurs-voisins\">Les mots portent leurs voisins</h2>\n<p>Dans la phrase ci-dessus, « am avut » est l'expression verbale, « timp » est ce qui manquait et « să gătesc » dit ce qui ne pouvait pas arriver. Appuyez sur un jeton dans la vue d'étude et vous obtenez son lemme, son rôle et sa morphologie. La couleur vous dit la même chose avant de toucher.</p>\n<h2 id=\"ce-qui-colle\">Ce qui colle</h2>\n<p>Vous êtes plus susceptible de vous rappeler « Nu am avut timp să gătesc » lorsque vous en avez besoin, car vous l'avez déjà vu fonctionner. Une entrée de liste n’est associée à aucune situation.</p>\n<p>LearnDex fournit 2 052 cartes annotées dans neuf langues cibles. Chaque carte est d'abord une phrase. Commencez par les jeux A1 et appuyez sur les mots que vous ne connaissez pas.</p>",
+        "toc": [
+          {
+            "id": "les-mots-portent-leurs-voisins",
+            "title": "Les mots portent leurs voisins"
+          },
+          {
+            "id": "ce-qui-colle",
+            "title": "Ce qui colle"
+          }
+        ],
+        "image": "/img/blog/2026/11/pourquoi-les-phrases-battent-les-listes-de-mots.webp"
+      },
+      "it": {
+        "lang": "it",
+        "title": "Perché le frasi battono gli elenchi di parole",
+        "description": "Gli elenchi di parole svaniscono rapidamente. Le frasi reali ti forniscono contesto, grammatica e memoria in un unico piccolo pacchetto.",
+        "slug": "perché-le-frasi-battono-gli-elenchi-di-parole",
+        "date": "2026-11-27T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Cerca la parola rumena \"timp\" su un dizionario e otterrai una riga: tempo. Leggi \"Nu am avut timp să gătesc.\" e otterrai una negazione, un passato, un oggetto e una clausola di scopo in sette parole. LearnDex costruisce mazzi attorno alle frasi perché quella grammatica extra viene fornita gratuitamente con il contesto.</p>\n<p>INTESTAZIONE Le parole trasportano i loro vicini</p>\n<p>Nella frase sopra, \"am avut\" è la frase verbale, \"timp\" è ciò che mancava e \"să gătesc\" dice ciò che non poteva accadere. Tocca un token nella vista dello studio e ne otterrai il lemma, il ruolo e la morfologia. Il colore ti dice la stessa cosa prima di toccare.</p>\n<p>INTESTAZIONE Ciò che rimane</p>\n<p>È più probabile che ricordi \"Nu am avut timp să gătesc\" quando ne hai bisogno, perché lo hai già visto funzionare. Una voce dell'elenco non ha alcuna situazione allegata.</p>\n<p>LearnDex spedisce 2.052 carte annotate in nove lingue di destinazione. Ogni carta è prima una frase. Inizia con i mazzi A1 e tocca le parole che non conosci.</p>",
+        "toc": [],
+        "image": "/img/blog/2026/11/perché-le-frasi-battono-gli-elenchi-di-parole.webp"
+      },
+      "nl": {
+        "lang": "nl",
+        "title": "Waarom zinnen woordenlijsten verslaan",
+        "description": "Woordenlijsten vervagen snel. Echte zinnen geven je context, grammatica en geheugen in één klein pakket.",
+        "slug": "waarom-zinnen-woordenlijsten-verslaan",
+        "date": "2026-11-27T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Zoek het Roemeense woord 'timp' op in een woordenboek en je krijgt één regel: tijd. Lees 'Nu am avut timp să gătesc.' en je krijgt in zeven woorden een ontkenning, een verleden tijd, een lijdend voorwerp en een doelzin. LearnDex bouwt stapels rond zinnen omdat die extra grammatica gratis wordt meegeleverd met de context.</p>\n<p>KOPMERK Woorden dragen hun naasten</p>\n<p>In de bovenstaande zin is 'am avut' de werkwoorduitdrukking, 'timp' is wat er ontbrak, en 'să gătesc' zegt wat niet kon gebeuren. Tik op een token in de studieweergave en je krijgt het lemma, de rol en de morfologie ervan. De kleur vertelt je hetzelfde voordat je tikt.</p>\n<p>KOERSMARK Wat blijft hangen</p>\n<p>De kans is groter dat u zich 'Nu am avut timp să gătesc' herinnert wanneer u het nodig heeft, omdat u het al hebt zien werken. Aan een lijstvermelding is geen situatie gekoppeld.</p>\n<p>LearnDex verzendt 2.052 geannoteerde kaarten in negen doeltalen. Elke kaart is eerst een zin. Begin met de A1-decks en tik op de woorden die je niet kent.</p>",
+        "toc": [],
+        "image": "/img/blog/2026/11/waarom-zinnen-woordenlijsten-verslaan.webp"
+      },
+      "pl": {
+        "lang": "pl",
+        "title": "Dlaczego zdania przewyższają listy słów",
+        "description": "Listy słów znikają szybko. Prawdziwe zdania zapewniają kontekst, gramatykę i pamięć w jednym małym pakiecie.",
+        "slug": "dlaczego-zdania-przewyższają-listy-słów",
+        "date": "2026-11-27T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Wyszukaj rumuńskie słowo „timp” w słowniku, a otrzymasz jedną linijkę: czas. Przeczytaj „Nu am avut timp să gătesc.”, a otrzymasz negację, czas przeszły, dopełnienie i klauzulę celu w siedmiu słowach. LearnDex buduje talie wokół zdań, ponieważ dodatkowa gramatyka jest bezpłatna wraz z kontekstem.</p>\n<p>ZNAK NAGŁÓWNY Słowa niosą ze sobą swoich sąsiadów</p>\n<p>W powyższym zdaniu „am avut” jest frazą czasownikową, „timp” jest tym, czego brakowało, a „să gătesc” mówi, co nie mogło się wydarzyć. Naciśnij token w widoku badania, a otrzymasz jego lemat, rolę i morfologię. Kolor mówi to samo, zanim dotkniesz.</p>\n<p>NAGŁÓWEK Co się przykleja</p>\n<p>Bardziej prawdopodobne jest, że przypomnisz sobie „Nu am avut timp să gătesc”, kiedy będziesz tego potrzebować, ponieważ widziałeś już, jak to działa. Wpis na liście nie jest powiązany z żadną sytuacją.</p>\n<p>LearnDex dostarcza 2052 kart z adnotacjami w dziewięciu językach docelowych. Każda karta jest najpierw zdaniem. Zacznij od talii A1 i zaznaczaj słowa, których nie znasz.</p>",
+        "toc": [],
+        "image": "/img/blog/2026/11/dlaczego-zdania-przewyższają-listy-słów.webp"
+      },
+      "ro": {
+        "lang": "ro",
+        "title": "De ce propozițiile bat listele de cuvinte",
+        "description": "Listele de cuvinte se estompează rapid. Propozițiile reale vă oferă context, gramatică și memorie într-un pachet mic.",
+        "slug": "de-ce-propozițiile-bat-listele-de-cuvinte",
+        "date": "2026-11-27T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Căutați cuvântul românesc <code>timp</code> într-un dicționar și obțineți un rând: timp. Citiți <code>Nu am avut timp să gătesc.</code> și obțineți negație, un timp trecut, un obiect și o propoziție scop în șapte cuvinte. LearnDex construiește pachete în jurul propozițiilor, deoarece acea gramatică suplimentară vine gratuită odată cu contextul.</p>\n<p>MARCA DE TIT Cuvintele își poartă vecinii</p>\n<p>În propoziția de mai sus, <code>am avut</code> este expresia verbală, <code>timp</code> este ceea ce lipsea, iar <code>să gătesc</code> spune ce nu s-a putut întâmpla. Atingeți un simbol în vizualizarea de studiu și obțineți lema, rolul și morfologia acestuia. Culoarea vă spune același lucru înainte de a atinge.</p>\n<h2 id=\"ce-se-lipește\">Ce se lipește</h2>\n<p>Este mai probabil să vă amintiți <code>Nu am avut timp să gătesc</code> atunci când aveți nevoie, pentru că ați văzut-o deja lucrând. O intrare în listă nu are nicio situație atașată.</p>\n<p>LearnDex livrează 2.052 de carduri adnotate în nouă limbi țintă. Fiecare card este mai întâi o propoziție. Începeți cu pachetele A1 și atingeți cuvintele pe care nu le cunoașteți.</p>",
+        "toc": [
+          {
+            "id": "ce-se-lipește",
+            "title": "Ce se lipește"
+          }
+        ],
+        "image": "/img/blog/2026/11/de-ce-propozițiile-bat-listele-de-cuvinte.webp"
+      },
+      "sv": {
+        "lang": "sv",
+        "title": "Varför meningar slår ordlistor",
+        "description": "Ordlistor bleknar snabbt. Riktiga meningar ger dig sammanhang, grammatik och minne i ett litet paket.",
+        "slug": "varför-meningar-slår-ordlistor",
+        "date": "2026-11-27T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Slå upp det rumänska ordet \"timp\" i en ordbok och du får en rad: tid. Läs <code>Nu am avut timp să gătesc.</code> och du får negation, en dåtid, ett objekt och en syftessats i sju ord. LearnDex bygger lekar kring meningar eftersom den extra grammatiken kommer gratis med sammanhanget.</p>\n<h2 id=\"ord-bär-sina-grannar\">Ord bär sina grannar</h2>\n<p>I meningen ovan är \"am avut\" verbfrasen, \"timp\" är det som saknades och \"să gătesc\" säger vad som inte kunde hända. Tryck på en token i studievyn så får du dess lemma, roll och morfologi. Färgen säger samma sak innan du knackar.</p>\n<p>RUBRIK Vad som fastnar</p>\n<p>Det är mer sannolikt att du kommer ihåg <code>Nu am avut timp să gătesc</code> när du behöver den, eftersom du redan har sett den fungera. En listpost har ingen situation bifogad.</p>\n<p>LearnDex skickar 2 052 annoterade kort på nio målspråk. Varje kort är en mening först. Börja med A1-kortlekarna och tryck på orden du inte känner till.</p>",
+        "toc": [
+          {
+            "id": "ord-bär-sina-grannar",
+            "title": "Ord bär sina grannar"
+          }
+        ],
+        "image": "/img/blog/2026/11/varför-meningar-slår-ordlistor.webp"
+      },
+      "tr": {
+        "lang": "tr",
+        "title": "Neden cümleler kelime listelerinden üstün",
+        "description": "Kelime listeleri çabuk unutulur. Gerçek cümleler bağlam, dilbilgisi ve hafızayı tek seferde verir.",
+        "slug": "neden-cümleler-kelime-listelerinden-üstün",
+        "date": "2026-11-27T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Sözlükte Romence \"timp\" sözcüğünü aradığınızda tek bir satır görürsünüz: zaman. 'Nu am avut timp să gătesc.'i okuduğunuzda yedi kelimeden oluşan olumsuzluk, geçmiş zaman, nesne ve amaç cümleciği elde edersiniz. LearnDex cümleler etrafında desteler oluşturur çünkü bu ekstra dilbilgisi bağlamla birlikte ücretsiz olarak gelir.</p>\n<h2 id=\"kelimeler-komşularını-taşır\">Kelimeler komşularını taşır</h2>\n<p>Yukarıdaki cümlede 'am avut' fiil cümlesidir, 'timp' eksik olanı, 'să gătesc' ise olamayacağını ifade etmektedir. Çalışma görünümünde bir jetona dokunduğunuzda onun lemmasını, rolünü ve morfolojisini elde edersiniz. Renk, dokunmadan önce size aynı şeyi söyler.</p>\n<h2 id=\"ne-yapışır\">Ne yapışır</h2>\n<p>İhtiyacınız olduğunda 'Nu am avut timp să gătesc'i hatırlama olasılığınız daha yüksektir çünkü onun işe yaradığını zaten görmüşsünüzdür. Bir liste girişine herhangi bir durum eklenmemiştir.</p>\n<p>LearnDex, dokuz hedef dilde 2.052 açıklamalı kart gönderiyor. Her kart öncelikle bir cümledir. A1 desteleriyle başlayın ve bilmediğiniz kelimelere dokunun.</p>",
+        "toc": [
+          {
+            "id": "kelimeler-komşularını-taşır",
+            "title": "Kelimeler komşularını taşır"
+          },
+          {
+            "id": "ne-yapışır",
+            "title": "Ne yapışır"
+          }
+        ],
+        "image": "/img/blog/2026/11/neden-cümleler-kelime-listelerinden-üstün.webp"
+      }
+    }
+  },
+  {
+    "key": "grammar-through-sentences",
+    "categories": [
+      "learning"
+    ],
+    "tags": [
+      "grammar",
+      "annotations"
+    ],
+    "translations": {
+      "en": {
+        "lang": "en",
+        "title": "Grammar through sentences, not tables",
+        "description": "Grammar notes are most useful when they point at the exact words that demonstrate a rule.",
+        "slug": "grammar-through-sentences",
+        "date": "2026-11-25T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>A grammar table tells you that a tense exists. It does not tell you when a\nlearner will actually need it. LearnDex keeps grammar notes short and attaches\nthem to token IDs, so a note highlights the precise words in the sentence that\ndemonstrate the point.</p>\n<p>When you open a note about the Romanian compound past, the auxiliary and the\nparticiple light up together. You see the construction in place instead of\nsearching for it in a paradigm.</p>\n<h2 id=\"why-this-matters\">Why this matters</h2>\n<ul>\n<li>The explanation stays next to the evidence.</li>\n<li>You can review the same structure in a different scenario later.</li>\n<li>Tags carry the grammar label, so no sentence has to be duplicated in a\nseparate grammar deck.</li>\n</ul>\n<p>This is why every card in the content corpus carries annotations rather than\nprose explanations alone. The app only displays what the data already knows.</p>",
+        "toc": [
+          {
+            "id": "why-this-matters",
+            "title": "Why this matters"
+          }
+        ],
+        "image": "/img/blog/2026/11/grammar-through-sentences.webp"
+      },
+      "fr": {
+        "lang": "fr",
+        "title": "La grammaire par les phrases, pas par les tableaux",
+        "description": "Les notes de grammaire sont plus utiles lorsqu'elles pointent vers les mots exacts qui illustrent une règle.",
+        "slug": "grammaire-par-les-phrases",
+        "date": "2026-11-25T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Un tableau de grammaire vous dit qu'un temps existe. Il ne vous dit pas quand\nun apprenant en aura réellement besoin. LearnDex garde les notes courtes et les\nattache à des identifiants de tokens : une note met en évidence précisément les\nmots qui illustrent le propos.</p>\n<p>Quand vous ouvrez une note sur le passé composé roumain, l'auxiliaire et le\nparticipe s'éclairent ensemble. Vous voyez la structure en place au lieu de la\nchercher dans un paradigme.</p>\n<h2 id=\"pourquoi-cest-important\">Pourquoi c'est important</h2>\n<ul>\n<li>L'explication reste à côté de la preuve.</li>\n<li>Vous pouvez retrouver la même structure dans un autre scénario.</li>\n<li>L'étiquette grammaticale vit dans les tags : aucune phrase n'a besoin d'être\ndupliquée dans un deck de grammaire séparé.</li>\n</ul>\n<p>C'est pourquoi chaque carte du corpus contient des annotations et pas seulement\nun texte explicatif. L'application affiche uniquement ce que les données savent\ndéjà.</p>",
+        "toc": [
+          {
+            "id": "pourquoi-cest-important",
+            "title": "Pourquoi c'est important"
+          }
+        ],
+        "image": "/img/blog/2026/11/grammaire-par-les-phrases.webp"
+      },
+      "tr": {
+        "lang": "tr",
+        "title": "Tablolarla değil, cümlelerle gramer",
+        "description": "Gramer notları, bir kuralı gösteren tam sözcükleri işaret ettiğinde en faydalı hale gelir.",
+        "slug": "cumlelerle-gramer",
+        "date": "2026-11-25T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Bir gramer tablosu bir zamanın var olduğunu söyler. Öğrenenin ona gerçekten\nne zaman ihtiyaç duyacağını söylemez. LearnDex gramer notlarını kısa tutar ve\ntoken kimliklerine bağlar; böylece bir not, konuyu gösteren sözcükleri tam olarak\nvurgular.</p>\n<p>Rumence bileşik geçmiş zaman hakkındaki bir notu açtığınızda yardımcı fiil ve\nortaç birlikte ışır. Yapıyı bir paradigmede aramak yerine yerinde görürsünüz.</p>\n<h2 id=\"neden-önemli\">Neden önemli</h2>\n<ul>\n<li>Açıklama, kanıtın yanında kalır.</li>\n<li>Aynı yapıyı başka bir senaryoda tekrar görebilirsiniz.</li>\n<li>Gramer etiketi tag'lerde taşındığı için bir cümleyi ayrı bir gramer deck'ine\nkopyalamak gerekmez.</li>\n</ul>\n<p>Bu yüzden içerik korpusundaki her kart düz metin açıklamanın yanında notlar da\ntaşır. Uygulama yalnızca verinin zaten bildiğini gösterir.</p>",
+        "toc": [
+          {
+            "id": "neden-önemli",
+            "title": "Neden önemli"
+          }
+        ],
+        "image": "/img/blog/2026/11/cumlelerle-gramer.webp"
+      }
+    }
+  },
+  {
+    "key": "why-sentences-first",
+    "categories": [
+      "learning"
+    ],
+    "tags": [
+      "sentences",
+      "method"
+    ],
+    "translations": {
+      "en": {
+        "lang": "en",
+        "title": "Why we start with sentences",
+        "description": "Isolated word lists feel productive but rarely survive a real conversation. Here is why LearnDex starts with whole sentences.",
+        "slug": "why-sentences-first",
+        "date": "2026-11-20T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>A word list gives you the comforting feeling of progress. You can tick boxes,\ncount items and watch a number go up. Then you try to speak, and the words do\nnot arrive in an order anyone would understand.</p>\n<p>Sentences carry the information that word lists throw away: word order,\nagreement, prepositions, negation and the small words that make a statement\nsound natural. When you study <code>Nu am avut timp să gătesc</code>, you learn the past\ntense, a time expression and a subjunctive construction at the same time.</p>\n<div class=\"md-callout md-callout-tip\">\n<p>Choose sentences you could actually imagine saying this week. Utility beats\nrarity when you are building a first corpus.</p>\n</div>\n<p>LearnDex shows the translation first, then lets you open every token. The point\nis not to memorise a sentence word for word. It is to notice how the language\nworks, once, in a context you can remember.</p>",
+        "toc": [],
+        "image": "/img/blog/2026/11/why-sentences-first.webp"
+      },
+      "fr": {
+        "lang": "fr",
+        "title": "Pourquoi commencer par les phrases",
+        "description": "Les listes de mots donnent une impression de progrès mais survivent rarement à une vraie conversation. Voici pourquoi LearnDex commence par des phrases entières.",
+        "slug": "pourquoi-phrases-dabord",
+        "date": "2026-11-20T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Une liste de mots donne un sentiment réconfortant de progrès. On coche des cases,\non compte les entrées et on regarde un nombre augmenter. Puis on essaie de\nparler, et les mots n'arrivent pas dans un ordre intelligible.</p>\n<p>Les phrases portent ce que les listes perdent : l'ordre des mots, l'accord, les\nprépositions, la négation et ces petits mots qui rendent une phrase naturelle.\nEn étudiant <code>Nu am avut timp să gătesc</code>, on apprend en même temps le passé\ncomposé, une expression de temps et une structure au subjonctif.</p>\n<div class=\"md-callout md-callout-tip\">\n<p>Choisissez des phrases que vous pourriez réellement dire cette semaine.\nL'utilité prime sur la rareté pour un premier corpus.</p>\n</div>\n<p>LearnDex affiche d'abord la traduction, puis vous laisse ouvrir chaque mot. Le but\nn'est pas de mémoriser une phrase mot pour mot, mais de remarquer une fois comment\nla langue fonctionne, dans un contexte dont vous vous souviendrez.</p>",
+        "toc": [],
+        "image": "/img/blog/2026/11/pourquoi-phrases-dabord.webp"
+      },
+      "tr": {
+        "lang": "tr",
+        "title": "Neden önce cümlelerle başlıyoruz",
+        "description": "Kelime listeleri verimli hissettirir ama gerçek bir sohbette pek işe yaramaz. LearnDex'in bütün cümlelerle başlamasının nedeni.",
+        "slug": "neden-once-cumle",
+        "date": "2026-11-20T00:00:00.000Z",
+        "minutes": 1,
+        "html": "<p>Bir kelime listesi ilerleme hissi verir. Kutuları işaretleyebilir, öğeleri\nsayabilir ve artan bir rakamı izleyebilirsiniz. Sonra konuşmaya çalışırsınız ve\nkelimeler kimsenin anlamayacağı bir sırayla gelmez.</p>\n<p>Cümleler, kelime listelerinin attığı bilgiyi taşır: kelime sırası, uyum, edatlar,\nolumsuzlama ve bir cümleyi doğal kılan küçük kelimeler. <code>Nu am avut timp să gătesc</code> cümlesini çalışırken geçmiş zamanı, bir zaman ifadesini ve bir\nsubjunctive yapısını aynı anda öğrenirsiniz.</p>\n<div class=\"md-callout md-callout-tip\">\n<p>Bu hafta gerçekten söyleyebileceğinizi hayal edebildiğiniz cümleleri seçin.\nİlk korpusta nadirlik değil, işe yararlık kazanır.</p>\n</div>\n<p>LearnDex önce çeviriyi gösterir, sonra her sözcüğü açmanıza izin verir. Amaç\nbir cümleyi kelimesi kelimesine ezberlemek değil; dilin nasıl çalıştığını,\nhatırlayabileceğiniz bir bağlamda bir kez fark etmektir.</p>",
+        "toc": [],
+        "image": "/img/blog/2026/11/neden-once-cumle.webp"
+      }
+    }
+  }
+]
