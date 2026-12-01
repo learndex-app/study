@@ -18,4 +18,4 @@ Cada idioma de destino, cada plataforma y cada vista está abierta desde el prin
 
 Las 2052 tarjetas de oraciones y los detalles de sus tokens se mantienen como contenido estático en el proyecto. El tiempo de ejecución del fonemizador Piper está incluido con la aplicación y los modelos de voz provienen de repositorios públicos de Hugging Face.
 
-Puede leer la licencia de contenido en el repositorio. Permite la reutilización con atribución y descarta el uso comercial.
+La app y todo su contenido están licenciados bajo AGPL-3.0 en el repositorio: una licencia copyleft que también cubre las versiones modificadas ofrecidas como servicios en red.

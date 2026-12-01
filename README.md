@@ -155,10 +155,9 @@ Localized Terms of Use and Privacy Policy pages live at `/{lang}/terms` and
 `/{lang}/privacy` (with translated slugs) and are linked from the footer. They
 state that LearnDex — the name comes from "learn decks" — is a free,
 volunteer-built tool that does not guarantee language learning and is not a
-certification programme. The application source code is licensed under
-AGPL-3.0-only (`LICENSE`); learning content is released under CC BY-NC 4.0
-(non-commercial, with attribution to LearnDex); see `CONTENT-LICENSE.md`.
-Third-party assets and dependencies keep their own licences.
+certification programme. The entire project — code, decks, annotations,
+translations and site copy — is licensed under AGPL-3.0-only (`LICENSE`).
+Third-party dependencies and voice packs keep their own licences.
 
 ## Install on mobile
 

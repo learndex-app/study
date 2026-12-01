@@ -18,4 +18,4 @@ Elke doeltaal, elk deck en elke weergave is vanaf het begin open. Er is geen pro
 
 De 2.052 zinkaarten en hun tokendetails worden als statische inhoud in het project bewaard. De Piper phonemizer-runtime wordt bij de app geleverd en stemmodellen zijn afkomstig van openbare Hugging Face-opslagplaatsen.
 
-U kunt de inhoudslicentie lezen in de repository. Het maakt hergebruik met bronvermelding mogelijk en sluit commercieel gebruik uit.
+De app en alle inhoud zijn in de repository gelicentieerd onder AGPL-3.0 – een copyleftlicentie die ook gewijzigde versies als netwerkdiensten omvat.

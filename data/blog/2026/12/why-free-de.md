@@ -18,4 +18,4 @@ Jede Zielsprache, jedes Deck und jede Ansicht ist von Anfang an offen. Es gibt k
 
 Die 2.052 Satzkarten und ihre Token-Details werden als statischer Inhalt im Projekt verwaltet. Die Piper Phonemizer-Laufzeitumgebung ist mit der App gebündelt und die Sprachmodelle stammen aus öffentlichen Hugging Face-Repositories.
 
-Sie können die Inhaltslizenz im Repository lesen. Es erlaubt eine Wiederverwendung mit Namensnennung und schließt eine kommerzielle Nutzung aus.
+App und alle Inhalte sind im Repository unter AGPL-3.0 lizenziert – eine Copyleft-Lizenz, die auch veränderte Versionen als Netzwerkdienste umfasst.

@@ -18,4 +18,4 @@ Chaque langue cible, chaque deck et chaque vue est ouvert dès le départ. Il n�
 
 Les 2 052 cartes de phrases et les détails de leurs jetons sont conservés en tant que contenu statique dans le projet. Le runtime Piper phonemizer est fourni avec l'application et les modèles vocaux proviennent de référentiels publics Hugging Face.
 
-Vous pouvez lire la licence du contenu dans le référentiel. Il permet une réutilisation avec attribution et exclut toute utilisation commerciale.
+L’application et tout son contenu sont sous licence AGPL-3.0 dans le dépôt : une licence copyleft qui couvre aussi les versions modifiées proposées comme services réseau.

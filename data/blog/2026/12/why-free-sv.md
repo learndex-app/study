@@ -18,4 +18,4 @@ Varje målspråk, varje kortlek och varje vy är öppen från början. Det finns
 
 De 2 052 meningskorten och deras tokendetaljer bibehålls som statiskt innehåll i projektet. Piper phonemizer runtime är buntad med appen, och röstmodeller kommer från offentliga Hugging Face-lager.
 
-Du kan läsa innehållslicensen i arkivet. Det tillåter återanvändning med attribution och utesluter kommersiell användning.
+Appen och allt dess innehåll är licensierade under AGPL-3.0 i arkivet – en copyleft-licens som även omfattar modifierade versioner som erbjuds som nätverkstjänster.

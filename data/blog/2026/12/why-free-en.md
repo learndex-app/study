@@ -18,4 +18,4 @@ Every target language, every deck and every view is open from the start. There i
 
 The 2,052 sentence cards and their token details are maintained as static content in the project. The Piper phonemizer runtime is bundled with the app, and voice models come from public Hugging Face repositories.
 
-You can read the content licence in the repository. It allows reuse with attribution and rules out commercial use.
+The app and all its content are licensed under AGPL-3.0 in the repository — a copyleft licence that also covers modified versions offered as network services.

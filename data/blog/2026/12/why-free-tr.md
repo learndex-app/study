@@ -18,4 +18,4 @@ Her hedef dil, her deste ve her görünüm başlangıçtan itibaren açıktır. 
 
 2.052 adet cümle kartı ve bunların token detayları projede statik içerik olarak tutulmaktadır. Piper telefonlaştırıcı çalışma zamanı uygulamayla birlikte gelir ve ses modelleri halka açık Hugging Face depolarından gelir.
 
-İçerik lisansını depoda okuyabilirsiniz. Atıf yapılarak yeniden kullanıma izin verir ve ticari kullanımı dışlar.
+Uygulama ve tüm içeriği depoda AGPL-3.0 ile lisanslıdır; ağ hizmeti olarak sunulan değiştirilmiş sürümleri de kapsayan bir copyleft lisansı.

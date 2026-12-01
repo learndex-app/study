@@ -95,10 +95,9 @@ describe('public site', () => {
     expect(screen.getByText(/does not issue certificates/)).toBeTruthy();
     expect(screen.getByText(/free tool built entirely by volunteers/)).toBeTruthy();
     expect(
-      screen.getByText(/Creative Commons Attribution-NonCommercial 4.0/),
+      screen.getByText(/GNU Affero General Public License v3.0 only/),
     ).toBeTruthy();
-    expect(screen.getAllByRole('link', { name: 'https://learndex.app' }).length).toBeGreaterThan(0);
-    expect(screen.getByRole('link', { name: /CC BY-NC 4.0/ })).toBeTruthy();
+    expect(screen.getByRole('link', { name: /AGPL-3.0/ })).toBeTruthy();
     expect(
       screen.getByRole('link', { name: 'https://github.com/OHF-Voice/piper1-gpl' }),
     ).toBeTruthy();

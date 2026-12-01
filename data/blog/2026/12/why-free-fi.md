@@ -18,4 +18,4 @@ Jokainen kohdekieli, jokainen kansi ja jokainen näkymä on avoinna alusta alkae
 
 2 052 lausekorttia ja niiden tunnustiedot säilytetään staattisena sisältönä projektissa. Piper phonemizer -ajonaika sisältyy sovellukseen, ja äänimallit tulevat julkisista Hugging Face -varastoista.
 
-Voit lukea sisällön lisenssin arkistosta. Se sallii uudelleenkäytön ja sulkee pois kaupallisen käytön.
+Sovellus ja kaikki sen sisältö on lisensoitu arkistossa AGPL-3.0:lla – copyleft-lisenssillä, joka kattaa myös verkkopalveluina tarjotut muokatut versiot.

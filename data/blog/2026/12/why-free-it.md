@@ -18,4 +18,4 @@ INTESTAZIONE Da dove proviene il contenuto
 
 Le 2.052 schede con frasi e i relativi dettagli sui token vengono mantenuti come contenuto statico nel progetto. Il runtime Piper phonemizer è fornito in bundle con l'app e i modelli vocali provengono da repository pubblici di Hugging Face.
 
-È possibile leggere la licenza del contenuto nel repository. Consente il riutilizzo con attribuzione ed esclude l'uso commerciale.
+L’app e tutti i suoi contenuti sono concessi con licenza AGPL-3.0 nel repository: una licenza copyleft che copre anche le versioni modificate offerte come servizi di rete.

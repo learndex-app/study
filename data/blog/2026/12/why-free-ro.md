@@ -18,4 +18,4 @@ Fiecare limbă țintă, fiecare pachet și fiecare vedere este deschisă de la �
 
 Cele 2.052 de carduri de propoziție și detaliile acestora sunt menținute ca conținut static în proiect. Durata de rulare a fonemizerului Piper este inclusă în aplicație, iar modelele de voce provin din depozitele publice Hugging Face.
 
-Puteți citi licența de conținut în depozit. Permite reutilizarea cu atribuire și exclude utilizarea comercială.
+Aplicația și tot conținutul său sunt licențiate în depozit sub AGPL-3.0 – o licență copyleft care acoperă și versiunile modificate oferite ca servicii în rețea.

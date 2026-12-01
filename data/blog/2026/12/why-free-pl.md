@@ -18,4 +18,4 @@ Każdy język docelowy, każda talia i każdy widok są otwarte od samego począ
 
 Karty zawierające 2052 zdania i szczegóły dotyczące ich tokenów są przechowywane w projekcie jako zawartość statyczna. Środowisko wykonawcze Piper fonemizer jest dołączone do aplikacji, a modele głosu pochodzą z publicznych repozytoriów Hugging Face.
 
-Licencję na zawartość możesz przeczytać w repozytorium. Umożliwia ponowne wykorzystanie z podaniem autorstwa i wyklucza wykorzystanie komercyjne.
+Aplikacja i cała jej zawartość są licencjonowane w repozytorium na mocy AGPL-3.0 – licencji copyleft obejmującej także zmodyfikowane wersje udostępniane jako usługi sieciowe.
