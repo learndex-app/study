@@ -63,6 +63,16 @@ export function LegalPage({ kind }: { kind: LegalKind }) {
                     CC BY-NC 4.0 — creativecommons.org/licenses/by-nc/4.0/
                   </a>
                 </p>
+                <p className="mt-2 text-sm">
+                  <a
+                    href="https://www.gnu.org/licenses/agpl-3.0.html"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-amber-700 underline underline-offset-2 hover:text-amber-500 dark:text-amber-400"
+                  >
+                    AGPL-3.0 — gnu.org/licenses/agpl-3.0.html
+                  </a>
+                </p>
               </>
             )}
           </section>

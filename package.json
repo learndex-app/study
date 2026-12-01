@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
+  "license": "AGPL-3.0-only",
   "scripts": {
     "dev": "BLOG_INCLUDE_FUTURE=1 node scripts/collect-blog.mjs && vite",
     "build": "node scripts/collect-blog.mjs && tsc -b && vite build && vite build --ssr src/ssr/prerender.tsx --outDir .ssr --emptyOutDir && node .ssr/prerender.js && node scripts/generate-sitemap.mjs && node scripts/submit-indexnow.mjs",
