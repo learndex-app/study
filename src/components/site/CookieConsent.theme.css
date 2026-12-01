@@ -1,0 +1,63 @@
+/**
+ * LearnDex theme for vanilla-cookieconsent v3.
+ * Amber accent, slate surfaces, light/dark via the html.dark class.
+ */
+#cc-main {
+  --cc-font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --cc-bg: #ffffff;
+  --cc-primary-color: #0f172a;
+  --cc-secondary-color: #475569;
+  --cc-modal-border-radius: 14px;
+  --cc-btn-border-radius: 9px;
+
+  --cc-btn-primary-bg: #f59e0b;
+  --cc-btn-primary-border-color: #f59e0b;
+  --cc-btn-primary-color: #0a0a0a;
+  --cc-btn-primary-hover-bg: #d97706;
+  --cc-btn-primary-hover-border-color: #d97706;
+  --cc-btn-primary-hover-color: #0a0a0a;
+
+  --cc-btn-secondary-bg: #f8fafc;
+  --cc-btn-secondary-border-color: #e2e8f0;
+  --cc-btn-secondary-color: #0f172a;
+  --cc-btn-secondary-hover-bg: #f1f5f9;
+  --cc-btn-secondary-hover-border-color: #cbd5e1;
+  --cc-btn-secondary-hover-color: #0f172a;
+
+  --cc-toggle-on-bg: #f59e0b;
+  --cc-toggle-on-knob-bg: #ffffff;
+  --cc-link-color: #b45309;
+
+  --cc-cookie-category-block-bg: #ffffff;
+  --cc-cookie-category-block-border: #e2e8f0;
+  --cc-cookie-category-block-hover-bg: #f8fafc;
+  --cc-cookie-category-block-hover-border: #cbd5e1;
+  --cc-section-category-border: #e2e8f0;
+  --cc-separator-border-color: #e2e8f0;
+  --cc-footer-bg: #ffffff;
+  --cc-footer-border-color: #e2e8f0;
+  --cc-footer-color: #475569;
+  --cc-overlay-bg: rgba(15, 23, 42, 0.5);
+}
+
+.dark #cc-main {
+  --cc-bg: #0f172a;
+  --cc-primary-color: #f1f5f9;
+  --cc-secondary-color: #94a3b8;
+  --cc-btn-secondary-bg: #1e293b;
+  --cc-btn-secondary-border-color: #334155;
+  --cc-btn-secondary-color: #e2e8f0;
+  --cc-btn-secondary-hover-bg: #334155;
+  --cc-btn-secondary-hover-border-color: #475569;
+  --cc-btn-secondary-hover-color: #ffffff;
+  --cc-link-color: #fbbf24;
+  --cc-cookie-category-block-bg: #1e293b;
+  --cc-cookie-category-block-border: #334155;
+  --cc-cookie-category-block-hover-bg: #334155;
+  --cc-cookie-category-block-hover-border: #475569;
+  --cc-section-category-border: #334155;
+  --cc-separator-border-color: #334155;
+  --cc-footer-bg: #0f172a;
+  --cc-footer-border-color: #334155;
+  --cc-footer-color: #94a3b8;
+}
